@@ -50,7 +50,7 @@ variable {
 
 variable {
   name = current_day
-  value = 0
+  value = 1
   reset_on_launch = false
 }
 
@@ -146,7 +146,7 @@ variable {
 
 variable {
   name = alive_players
-  value = 0
+  value = 14
   reset_on_launch = false
 }
 
@@ -170,7 +170,7 @@ variable {
 
 variable {
   name = player_13
-  value = Nobody!
+  value = Kai
   reset_on_launch = false
 }
 
@@ -188,7 +188,7 @@ variable {
 
 variable {
   name = player_14
-  value = Nobody!
+  value = anya
   reset_on_launch = false
 }
 
@@ -338,7 +338,7 @@ variable {
 
 variable {
   name = player_11
-  value = Nobody!
+  value = Alex
   reset_on_launch = false
 }
 
@@ -356,7 +356,7 @@ variable {
 
 variable {
   name = player_12
-  value = Nobody!
+  value = Sunny
   reset_on_launch = false
 }
 
@@ -368,7 +368,7 @@ variable {
 
 variable {
   name = player_10
-  value = Nobody!
+  value = efe
   reset_on_launch = false
 }
 
@@ -673,6 +673,12 @@ variable {
 }
 
 variable {
+  name = outsiders
+  value = [{id:"butler"},{id:"drunk"},{id:"recluse"},{id:"saint"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"}]
+  reset_on_launch = false
+}
+
+variable {
   name = p9_r4_icon
   value = none
   reset_on_launch = false
@@ -950,7 +956,7 @@ variable {
 
 variable {
   name = storyteller
-  value = false
+  value = true
   reset_on_launch = false
 }
 
@@ -1069,6 +1075,13 @@ variable {
 }
 
 variable {
+  name = townsfolk
+  type = list
+  value = ["test","test","test"]
+  reset_on_launch = false
+}
+
+variable {
   name = bag_grandmother
   value = 0
   reset_on_launch = false
@@ -1118,7 +1131,7 @@ variable {
 
 variable {
   name = minion_count
-  value = 1
+  value = 3
   reset_on_launch = false
 }
 
@@ -1196,7 +1209,7 @@ variable {
 
 variable {
   name = day_start
-  value = 21:09
+  value = 17:17
   reset_on_launch = false
 }
 
@@ -1437,6 +1450,12 @@ variable {
 variable {
   name = bag_princess
   value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = minions
+  value = [{id:"poisoner"},{id:"spy"},{id:"scarletwoman"},{id:"baron"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"}]
   reset_on_launch = false
 }
 
@@ -1880,7 +1899,7 @@ variable {
 
 variable {
   name = player_1
-  value = Nobody!
+  value = Shane
   reset_on_launch = false
 }
 
@@ -1898,13 +1917,13 @@ variable {
 
 variable {
   name = player_5
-  value = Nobody!
+  value = Selina
   reset_on_launch = false
 }
 
 variable {
   name = player_4
-  value = Nobody!
+  value = Emma
   reset_on_launch = false
 }
 
@@ -1916,19 +1935,19 @@ variable {
 
 variable {
   name = player_3
-  value = Nobody!
+  value = Will
   reset_on_launch = false
 }
 
 variable {
   name = player_2
-  value = Nobody!
+  value = Olivia
   reset_on_launch = false
 }
 
 variable {
   name = player_9
-  value = Nobody!
+  value = Zack
   reset_on_launch = false
 }
 
@@ -1940,19 +1959,19 @@ variable {
 
 variable {
   name = player_8
-  value = Nobody!
+  value = Makena
   reset_on_launch = false
 }
 
 variable {
   name = player_7
-  value = Nobody!
+  value = Steve
   reset_on_launch = false
 }
 
 variable {
   name = player_6
-  value = Nobody!
+  value = Celeste
   reset_on_launch = false
 }
 
@@ -2030,7 +2049,7 @@ variable {
 
 variable {
   name = town_count
-  value = 3
+  value = 9
   reset_on_launch = false
 }
 
@@ -2090,7 +2109,7 @@ variable {
 
 variable {
   name = game_active
-  value = false
+  value = true
   reset_on_launch = false
 }
 
@@ -2121,6 +2140,12 @@ variable {
 variable {
   name = bag_librarian
   value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = demons
+  value = [{id:"imp"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"},{id:"none"}]
   reset_on_launch = false
 }
 
@@ -2210,7 +2235,7 @@ variable {
 
 variable {
   name = player_count
-  value = 0
+  value = 14
   reset_on_launch = false
 }
 
@@ -2306,7 +2331,7 @@ variable {
 
 variable {
   name = script_json
-  value = 
+  value = [{"id":"_meta","name":"Words with Friends","author":"Schnauzer","firstNight":["dusk","yaggababble","magician","minioninfo","demoninfo","marionette","godfather","preacher","pukka","amnesiac","butler","noble","balloonist","villageidiot","ogre","highpriestess","dawn"]},"noble","highpriestess","preacher","balloonist","villageidiot","acrobat","savant","fisherman","slayer","princess","soldier","magician","amnesiac","butler","ogre","recluse","sweetheart","godfather","assassin","scarletwoman","marionette","yaggababble","pukka","imp","vigormortis","gunslinger","deviant","scapegoat","gnome","djinn"]
   reset_on_launch = false
 }
 
@@ -2336,7 +2361,7 @@ variable {
 
 variable {
   name = stored_player_count
-  value = 14
+  value = 0
   reset_on_launch = false
 }
 
@@ -2498,7 +2523,7 @@ variable {
 
 variable {
   name = outsider_count
-  value = 0
+  value = 1
   reset_on_launch = false
 }
 
@@ -2606,7 +2631,7 @@ variable {
 
 variable {
   name = phase
-  value = 0
+  value = 2
   reset_on_launch = false
 }
 

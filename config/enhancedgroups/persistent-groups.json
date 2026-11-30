@@ -4,174 +4,174 @@
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "edc3b3e4-ae28-4a7c-afc5-9eaea06caaab"
+    "id": "20194a0e-f1c1-4210-84c6-a6569478e946"
   },
   {
     "name": "Orange House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "ae4c0614-b42d-4b8d-beea-bb18971e65c4"
+    "id": "1d102687-81d3-47f5-a171-aebb552063b2"
   },
   {
     "name": "Yellow House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "ca8b5810-57dd-48be-87de-e3d1e05b01e3"
+    "id": "9eb56283-56c7-477c-b6a4-08d438970067"
   },
   {
     "name": "Lime House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "2407cac4-b96e-463f-8fc6-2a156de07d40"
+    "id": "a240960c-bd7d-4193-b2e5-e7cd47821c81"
   },
   {
     "name": "Green House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "27a49571-ccb8-4b25-9a39-f449e68f0ac2"
+    "id": "3aa1a353-2dbf-4307-a59d-76dec1c9ccb4"
   },
   {
     "name": "Mint House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "ba25c40b-a54e-44c1-ad02-a1d365a1ac62"
+    "id": "b1f5346b-2dec-4ddb-ac10-69c9b0ccb2eb"
   },
   {
     "name": "Cyan House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "77546792-5abe-4475-9897-c0641fa30b0d"
+    "id": "9475f459-c84f-4b3d-a57b-f37ce67b1183"
   },
   {
     "name": "Blue House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "72b77d14-d1cb-4a2d-b00d-784fab11cc61"
+    "id": "2dc40564-9496-47c0-93e3-bdc9dcaf69f8"
   },
   {
     "name": "Navy House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "b7cddfb9-a241-43e1-90eb-3d1e42800592"
+    "id": "a1213c9c-1203-41b0-81bf-b32ecc937c53"
   },
   {
     "name": "Purple House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "c2a071ec-d4f3-4e83-9a4b-909ea24533c8"
+    "id": "46804a59-835c-4388-a9f5-7d6a11de31f7"
   },
   {
     "name": "Lavender House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "8fc2d997-51ef-42a6-9856-3397272bac86"
+    "id": "ec9932ee-c9c3-4a24-b7d6-5aba7a084a48"
   },
   {
     "name": "Magenta House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "5a337d2a-22fd-46f6-b65e-531848cc3f1a"
+    "id": "a1385715-7c08-489f-9330-a78b7173e50c"
   },
   {
     "name": "White House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "103fa130-9e5c-40a8-9591-21778b5efb66"
+    "id": "2d74f442-209b-4e96-baa3-ce11594a5471"
   },
   {
     "name": "Gray House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "94a8924c-6a9f-420c-8f24-9b0f2483d3d8"
+    "id": "686da4ad-3336-460d-9471-00b4ab2d8063"
   },
   {
     "name": "Black House",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": true,
-    "id": "aa7b847c-8d3e-49c1-a718-e47439bd217d"
+    "id": "f079a08a-f5df-4a49-a467-79423b16e8cc"
   },
   {
     "name": "Beet Field",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": false,
-    "id": "45d754e8-7904-487a-93ea-7ad6a07e51cd"
+    "id": "bb180286-5a0b-4646-a211-4fbdcb2ce133"
   },
   {
     "name": "Wheat Field",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": false,
-    "id": "68103b6c-188f-4d52-b51c-03d12dc37c5e"
+    "id": "a4247283-aa85-4cb1-af8f-d8452143f3d9"
   },
   {
     "name": "Church of Miku",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": false,
-    "id": "634661ea-d50e-463c-b780-a7c3fa300b06"
+    "id": "1327a83e-7ad0-4da1-bf1a-a5f2c0cee68d"
   },
   {
     "name": "Graveyard",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": false,
-    "id": "4134374b-41a2-4ec1-9ce7-7be2e15ad53e"
+    "id": "111b6c0d-2316-4736-9d20-1f8a58569732"
   },
   {
     "name": "Inn",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": false,
-    "id": "b13c20a6-6d0a-40a9-8647-24617ba207eb"
+    "id": "6e02d6fd-9d62-4c7c-8a31-dfc6e8a09d21"
   },
   {
     "name": "Greenhouse",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": false,
-    "id": "009ac67d-4cd3-4d30-9de5-cd55b7a78161"
+    "id": "be4096ed-c0e0-4f04-9e68-59a98865cf8b"
   },
   {
     "name": "Bakery",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": false,
-    "id": "6d6c5cdc-7556-4390-b40e-481a34831ee0"
+    "id": "19234977-a3be-4be0-b39f-6b4e60edaebb"
   },
   {
     "name": "Storyteller Den",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": false,
-    "id": "283d8e90-f59e-4845-8640-f8b0733840d6"
+    "id": "b9f30a34-c341-4316-9114-8020a7f5e625"
   },
   {
     "name": "Town Square",
     "password": "ct",
     "type": "OPEN",
     "hidden": false,
-    "id": "56750513-5e17-49b9-962a-f69982c11333"
+    "id": "ea432088-72a7-4fc2-9183-801cdee07c20"
   },
   {
     "name": "Night Chat",
     "password": "ct",
     "type": "ISOLATED",
     "hidden": false,
-    "id": "27251bbd-9c86-4f78-985a-72961bdbe008"
+    "id": "50c4169d-e091-44ee-8e77-6d8760326f64"
   }
 ]
