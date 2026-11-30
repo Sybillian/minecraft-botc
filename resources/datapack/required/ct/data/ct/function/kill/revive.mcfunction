@@ -21,4 +21,5 @@ execute as @s[team=15_black] run team modify 15_black suffix {"text":""}
 tellraw @a [{"translate":"clocktower.notice.revived","color":"green","with":[{"selector":"@s","color":"white"}]}]
 execute as @a at @s run playsound ct:clocktower.revive voice @s ~ ~ ~ 1
 
+schedule function ct:util/motd/store_data 1t
 execute as @a run function ct:util/update_shrouds

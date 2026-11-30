@@ -16,7 +16,9 @@ execute as @s[tag=voting_banshee] run scoreboard players operation total vote +=
 
 tag @s[tag=voting_ghost] add voted_today
 tellraw @s[tag=voting_yes] [{"text":"You voted §aYES§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
-tellraw @s[tag=!voting_yes] [{"text":"You voted §cNO§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
+tellraw @s[tag=voting_ghost] [{"text":"You voted §aYES§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
+tellraw @s[tag=voting_banshee] [{"text":"You voted §aYES§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
+tellraw @s[tag=voting_no] [{"text":"You voted §cNO§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
 
 execute store result storage ct:players votes int 1 run scoreboard players get total vote
 execute store result storage ct:players majority int 1 run scoreboard players get current_majority vote
