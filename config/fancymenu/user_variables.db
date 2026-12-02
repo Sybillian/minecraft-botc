@@ -56,7 +56,7 @@ variable {
 
 variable {
   name = current_day
-  value = 0
+  value = 1
   reset_on_launch = false
 }
 
@@ -152,7 +152,7 @@ variable {
 
 variable {
   name = alive_players
-  value = 0
+  value = 14
   reset_on_launch = false
 }
 
@@ -536,7 +536,7 @@ variable {
 
 variable {
   name = seat_data
-  value = [{alive:0,pronouns:"they/them",reminders:[],role:0,username:"Sybillian"},{alive:1b,pronouns:"",reminders:[],role:{alignment:"good",id:"none",team:"townsfolk"},username:""}]
+  value = [{alive:0,pronouns:"",reminders:[],role:0,username:""},{alive:1b,pronouns:"",reminders:[],role:{alignment:"good",id:"none",team:"townsfolk"},username:""}]
   reset_on_launch = false
 }
 
@@ -974,7 +974,7 @@ variable {
 
 variable {
   name = storyteller
-  value = false
+  value = true
   reset_on_launch = false
 }
 
@@ -1226,7 +1226,7 @@ variable {
 
 variable {
   name = day_start
-  value = 21:10
+  value = 20:12
   reset_on_launch = false
 }
 
@@ -2114,7 +2114,7 @@ variable {
 
 variable {
   name = game_active
-  value = false
+  value = true
   reset_on_launch = false
 }
 
@@ -2295,6 +2295,13 @@ variable {
 variable {
   name = bag_ojo
   value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = my_list
+  type = list
+  value = ["Selina","Sybillian"]
   reset_on_launch = false
 }
 
@@ -2480,7 +2487,7 @@ variable {
 
 variable {
   name = speed_boost
-  value = 0
+  value = 1
   reset_on_launch = false
 }
 
@@ -2540,7 +2547,7 @@ variable {
 
 variable {
   name = outsider_count
-  value = 2
+  value = 1
   reset_on_launch = false
 }
 
@@ -2648,7 +2655,7 @@ variable {
 
 variable {
   name = phase
-  value = 0
+  value = 2
   reset_on_launch = false
 }
 

@@ -25,22 +25,6 @@ title @a times 1s 2s 1s
 
 gamemode spectator @a[tag=spectator]
 
-team join 01_red @r[team=,tag=!storyteller,tag=!spectator]
-team join 02_orange @r[team=,tag=!storyteller,tag=!spectator]
-team join 03_yellow @r[team=,tag=!storyteller,tag=!spectator]
-team join 04_lime @r[team=,tag=!storyteller,tag=!spectator]
-team join 05_green @r[team=,tag=!storyteller,tag=!spectator]
-team join 06_mint @r[team=,tag=!storyteller,tag=!spectator]
-team join 07_cyan @r[team=,tag=!storyteller,tag=!spectator]
-team join 08_blue @r[team=,tag=!storyteller,tag=!spectator]
-team join 09_navy @r[team=,tag=!storyteller,tag=!spectator]
-team join 10_purple @r[team=,tag=!storyteller,tag=!spectator]
-team join 11_magenta @r[team=,tag=!storyteller,tag=!spectator]
-team join 12_lavender @r[team=,tag=!storyteller,tag=!spectator]
-team join 13_white @r[team=,tag=!storyteller,tag=!spectator]
-team join 14_gray @r[team=,tag=!storyteller,tag=!spectator]
-team join 15_black @r[team=,tag=!storyteller,tag=!spectator]
-
 function ct:util/color_names
 
 data modify block 121 72 68 front_text.messages[1] set value {"selector":"@a[team=01_red]"}

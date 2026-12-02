@@ -4,4 +4,4 @@ execute if entity @a[tag=spectator,scores={vc=21}] unless data storage ct:vc inn
 execute if entity @a[tag=storyteller,scores={vc=21}] unless data storage ct:vc inn[{"text":"✎","color":"gray","font":"minecraft:default"}] run data modify storage ct:vc inn append value {"text":"✎","color":"gray","font":"minecraft:default"}
 execute unless entity @a[tag=spectator,scores={vc=21}] run data remove storage ct:vc inn[{"text":"👁","color":"gray","font":"minecraft:default"}]
 execute unless entity @a[tag=storyteller,scores={vc=21}] run data remove storage ct:vc inn[{"text":"✎","color":"gray","font":"minecraft:default"}]
-scoreboard players set greenhouse vc 0
+scoreboard players set inn vc 0

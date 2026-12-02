@@ -6,17 +6,17 @@
     "minecraft:used": {
       "minecraft:carrot_on_a_stick": 6
     },
-    "minecraft:dropped": {
-      "minecraft:compass": 1
-    },
     "minecraft:custom": {
       "minecraft:damage_resisted": 500,
-      "minecraft:time_since_rest": 1098527,
-      "minecraft:total_world_time": 1338750,
-      "minecraft:leave_game": 35,
-      "minecraft:play_time": 1098527,
-      "minecraft:time_since_death": 1098527,
+      "minecraft:time_since_rest": 1105254,
+      "minecraft:total_world_time": 1387144,
+      "minecraft:leave_game": 41,
+      "minecraft:play_time": 1105254,
+      "minecraft:time_since_death": 1105254,
       "minecraft:drop": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:compass": 1
     }
   },
   "DataVersion": 5023

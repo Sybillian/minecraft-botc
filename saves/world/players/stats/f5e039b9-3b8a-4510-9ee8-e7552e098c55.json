@@ -5,11 +5,11 @@
     },
     "minecraft:custom": {
       "minecraft:damage_resisted": 460,
-      "minecraft:time_since_rest": 864628,
-      "minecraft:total_world_time": 1079726,
-      "minecraft:leave_game": 35,
-      "minecraft:play_time": 864628,
-      "minecraft:time_since_death": 864628
+      "minecraft:time_since_rest": 871731,
+      "minecraft:total_world_time": 1127234,
+      "minecraft:leave_game": 42,
+      "minecraft:play_time": 871731,
+      "minecraft:time_since_death": 871731
     }
   },
   "DataVersion": 5023

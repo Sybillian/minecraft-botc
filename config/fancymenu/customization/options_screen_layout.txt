@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = options_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1794651864119
+  last_edited_time = 1796201668024
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:b48aa74d-da9b-4525-8783-097d5e0b20b1-1794643910701] = [groups:][instances:]
+  [loading_requirement_container_meta:c3d97ac5-ab76-4ad4-8a7a-61f5b7b20028-1796201587017] = [groups:][instances:]
 }
 
 menu_background {
@@ -134,6 +134,7 @@ decoration_overlay {
   overlay_type = browser
   instance_identifier = 8656de65-e8f2-421c-900a-21f7f715d3c5-1784681293251
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
   url = https://docs.fancymenu.net
   consume_mouse_clicks = true
   consume_mouse_scrolls = true
@@ -151,6 +152,7 @@ decoration_overlay {
   overlay_type = glsl
   instance_identifier = e697d747-79ac-4d78-ab56-b40880105cd7-1784681293251
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
   inline_shader_source = 
   buffer_a_inline_source = 
   buffer_b_inline_source = 
@@ -188,9 +190,33 @@ decoration_overlay {
 }
 
 decoration_overlay {
+  overlay_type = shooting_stars
+  instance_identifier = 450340d6-7d44-49c5-82fd-b8148801186d-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+}
+
+decoration_overlay {
+  overlay_type = aurora
+  instance_identifier = e5654d97-d612-4499-ab5d-381c8e93d581-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  edge_color = #58F2A2
+  tip_color = #AA52BC
+}
+
+decoration_overlay {
+  overlay_type = clouds
+  instance_identifier = 3bd24c1b-9bac-46bb-8b4b-26f5c8ab2002-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+}
+
+decoration_overlay {
   overlay_type = buddy
   instance_identifier = 9566fb5f-2d28-4764-8d83-82e689061e7d-1784681293251
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
   buddy_hunger_decay_per_tick = 0.005
   buddy_happiness_decay_per_tick = 0.003
   buddy_fun_decay_per_tick = 0.002
@@ -221,6 +247,10 @@ decoration_overlay {
   overlay_type = string_lights
   instance_identifier = 51a28bb0-9559-4f04-ab02-59eb70354a37-1784681293251
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  look = simple
+  string_lights_pine_garland = false
+  string_lights_program = on
   string_lights_scale = 1.0
   string_lights_wind_strength = 1.0
   string_lights_flicker_speed = 1.0
@@ -286,9 +316,10 @@ decoration_overlay {
   overlay_type = fireworks
   instance_identifier = 0ad06e7a-afe2-4b9d-8f21-bc977833e981-1784681293252
   show_decoration_overlay = false
-  fireworks_scale = 1.0
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
   fireworks_explosion_size = 1.0
-  fireworks_amount = 1.0
   fireworks_show_rockets = true
 }
 
@@ -296,8 +327,9 @@ decoration_overlay {
   overlay_type = snowfall
   instance_identifier = 26d9b77b-bfcc-42b4-bdab-f5bddaa00692-1784681293252
   show_decoration_overlay = false
-  snow_intensity = 1.0
-  snow_scale = 1.0
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
   snow_speed = 1.0
   snow_accumulation = true
   snow_color_hex = #FFFFFF
@@ -307,8 +339,9 @@ decoration_overlay {
   overlay_type = rainfall
   instance_identifier = dd75bfc1-a2af-4c9a-ba29-2c4c2502ae54-1784681293252
   show_decoration_overlay = false
-  rain_intensity = 1.0
-  rain_scale = 1.0
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
   rain_thunder_brightness = 1.0
   rain_puddles = true
   rain_drips = true
@@ -320,6 +353,9 @@ decoration_overlay {
   overlay_type = fireflies
   instance_identifier = 0838a721-7d0d-45e0-b56a-7a1061e8614f-1784681293252
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  look = simple
+  firefly_unlit_bodies = false
   firefly_group_density = 1.0
   firefly_group_amount = 1.0
   firefly_group_size = 1.0
@@ -330,9 +366,55 @@ decoration_overlay {
 }
 
 decoration_overlay {
+  overlay_type = sky_lanterns
+  instance_identifier = 0567385d-aede-48d0-91a5-d4afb3f577b0-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+}
+
+decoration_overlay {
+  overlay_type = butterflies
+  instance_identifier = e175dcf1-7d5d-4b58-a815-a6bd62d80521-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+}
+
+decoration_overlay {
+  overlay_type = birds
+  instance_identifier = 7cee2a1e-3d70-4599-94cf-ea2192fb7c3b-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+}
+
+decoration_overlay {
+  overlay_type = bats
+  instance_identifier = df938545-a029-47a7-b15c-ddc1639f543e-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+}
+
+decoration_overlay {
+  overlay_type = bubbles
+  instance_identifier = 58606c58-b56c-4b8e-80d9-891d7bcee56f-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+}
+
+decoration_overlay {
   overlay_type = leaves
   instance_identifier = 02e57353-ea23-4f85-b992-f9656d1c7dae-1784681293252
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  look = detailed
+  leaves_colors = autumn_mix
   leaves_density = 1.0
   leaves_wind_intensity = 1.0
   leaves_wind_blows = true
@@ -343,17 +425,96 @@ decoration_overlay {
 }
 
 decoration_overlay {
+  overlay_type = cherry_blossoms
+  instance_identifier = 0bfcacb4-54d7-4c1c-90ff-353e14bdee9c-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  look = detailed
+  cherry_blossoms_left_branch = true
+  cherry_blossoms_right_branch = true
+  amount = 100
+}
+
+decoration_overlay {
   overlay_type = confetti
   instance_identifier = a3cc071b-ce85-4ec3-b75b-c1a9c6698628-1784681293252
   show_decoration_overlay = false
-  confetti_scale = 1.0
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+  confetti_poppers = true
+  confetti_click_bursts = true
   confetti_fall_speed = 1.0
-  confetti_burst_density = 1.0
-  confetti_burst_amount = 1.0
   confetti_particle_cap = 500
   confetti_color_mix_mode = true
-  confetti_mouse_click_mode = false
   confetti_color_hex = #FFFFFF
+}
+
+decoration_overlay {
+  overlay_type = embers
+  instance_identifier = 17fe07c8-2d87-409b-944a-92b4db9eb0cf-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  ash_on_floor = true
+  ash_on_elements = true
+}
+
+decoration_overlay {
+  overlay_type = fog
+  instance_identifier = fd4ccf10-b4ec-40fd-8e0a-7b0423646c84-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  clear_around_pointer = true
+}
+
+decoration_overlay {
+  overlay_type = sunbeams
+  instance_identifier = 55553f43-9eeb-42ca-8520-5db62e056ac1-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  sun_side = top
+  sun_angle = -50
+  sun_color = #FFE9A6
+  sun_intensity = 100
+  sun_glow = true
+  dust = true
+  hit_elements = true
+}
+
+decoration_overlay {
+  overlay_type = overgrowth
+  instance_identifier = 0c5c8066-4875-441a-ae92-bb761476868f-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  grass = true
+  left_vines = true
+  right_vines = true
+  on_elements = true
+  flowers_on_vines = true
+  flowers_on_elements = true
+  flowers_in_grass = true
+  flower_amount = 25
+}
+
+decoration_overlay {
+  overlay_type = cobwebs
+  instance_identifier = 41f21943-9974-427a-936b-fce71fe81b22-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  left_web = true
+  right_web = true
+  spiders = true
+  closed_front = false
+}
+
+decoration_overlay {
+  overlay_type = frost
+  instance_identifier = 3bd41f39-cca6-4f34-90ff-31bdf607f758-1796201295086
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  screen_edges = true
+  corners = true
+  on_elements = true
 }
 
 screen_audio_settings {

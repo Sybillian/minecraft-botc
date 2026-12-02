@@ -1,0 +1,31 @@
+BotC v1.7.0 - XX XX, 2026
+
+Changes and features:
+- Updated to Minecraft 26.3
+- Added a HUD element to display the current number of votes as well as the required majority.
+- Added a nice little bug to the Report Modpack Bugs button.
+- Added a Discord button to the Multiplayer menu.
+- Added a "Clocktower Items" creative tab to quickly grab copies of items that can normally only be spawned in.
+- Redid the Storyteller HUD element for managing an active nomination.
+- Character tokens in the bag menu now get slightly larger when they are selected.
+- When a player receives a role, it now automatically appears on their spot in the Grimoire.
+- Vote items can no longer be removed from your offhand.
+- Community Created Content icon should no longer have a delay in appearing.
+- Keybinds are now split into a few different categories in the Controls menu.
+
+Technical changes:
+- Now using Tinker's Toolkit instead of the abandoned ChatBinds for keybinds.
+- Added a section in set_grim_roles.mcfunction to show a player's own role in their Grimoire upon reveal. Homebrew tools may need to update for this.
+- The loot table format has changed in Minecraft 26.3. You will need to update this if you have changed compass positions or player skulls.
+- Many previously-hardcoded texts are now translated.
+
+Fixed bugs:
+- #18: Character Icon Size slider does not correctly adjust for resolution
+- #136: 'TP to House' Menu non functional
+- #144: The log can get spammed with FM errors the first time a given menu is opened.
+- #160: Community Created Content icon in pause menu does not scale properly with gui scale
+- #185: Changing Reminder Tokens or Character in Grim changes its size
+- #186: Make fancy menu assets resource packable
+- #196: Voting items can be removed from the offhand, which causes issues
+- #202: Players can drop items that they should not be able to
+- The inn has a barrier particle outside of it at all times.

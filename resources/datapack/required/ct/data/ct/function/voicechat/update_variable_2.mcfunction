@@ -1,0 +1,1 @@
+$fmdata send @s update_vc $(den)
