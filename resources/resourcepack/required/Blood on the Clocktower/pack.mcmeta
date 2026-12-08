@@ -1,8 +1,8 @@
 {
     "pack": {
-      "pack_format": 65,
+      "pack_format": 97.1,
       "description": "Required assets for\nBotC modpack.",
       "max_format": 1000,
-      "min_format": 65
+      "min_format": 97.1
     }
   }

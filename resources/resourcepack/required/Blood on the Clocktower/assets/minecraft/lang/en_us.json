@@ -52,10 +52,19 @@
     "clocktower.ui.update_available": "Update available!",
     "clocktower.ui.botc": "BotC",
     // Options Menu
-    "clocktower.button.botc_options.label": "BotC Options",
+    "clocktower.button.botc_options.label": "Modpack Options",
     "clocktower.button.botc_options.hint": "Edit BotC game settings.",
     "clocktower.button.botc_options.hint_alt": "This menu is only accessible while in a world.",
     "clocktower.button.credits.label": "Modpack Credits",
+    // Controls
+    "key.category.tinkerstoolkit.storyteller": "§c§l§nClocktower - Storyteller§r",
+    "key.category.tinkerstoolkit.player": "§c§l§nClocktower - Player§r",
+    "keybinds.tinkerstoolkit.key.ct.grimoire": "Open Grimoire",
+    "keybinds.tinkerstoolkit.key.ct.script": "Open Script",
+    "keybinds.tinkerstoolkit.key.ct.night_chat": "Toggle Night Chat",
+    "keybinds.tinkerstoolkit.key.ct.nomination": "Nomination",
+    "keybinds.tinkerstoolkit.key.ct.quick_actions": "Quick Actions",
+    "keybinds.tinkerstoolkit.key.ct.toggle_gamemode": "Toggle Own Visibility",
     // Grimoire Action Menu Buttons
     "clocktower.button.game_actions.label": "Game Actions",
     "clocktower.button.special_actions.label": "Special Actions",
@@ -149,7 +158,6 @@
     //
     // PREFIXES
     //
-    "clocktower.prefix.notification": "! ",
     "clocktower.prefix.generic": "§l!§r ",
     "clocktower.prefix.error": "§c!§r ",
     "clocktower.prefix.the": "The ",
