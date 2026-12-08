@@ -661,6 +661,12 @@ variable {
 }
 
 variable {
+  name = toast
+  value = none
+  reset_on_launch = false
+}
+
+variable {
   name = p13_r3_text
   value = none
   reset_on_launch = false
@@ -1639,6 +1645,12 @@ variable {
 }
 
 variable {
+  name = waking
+  value = none
+  reset_on_launch = false
+}
+
+variable {
   name = p1_r0_text
   value = investigator_wrong
   reset_on_launch = false
@@ -2234,7 +2246,7 @@ variable {
 
 variable {
   name = player_count
-  value = 1
+  value = 0
   reset_on_launch = false
 }
 
