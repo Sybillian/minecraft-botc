@@ -1,7 +1,8 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Sybillian/minecraft-botc/refs/heads/main/config/fancymenu/assets/menu/loading_logo.png" />
   <br><br>
-  <a href="https://modrinth.com/modpack/blood-on-the-clocktower"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg" /></a>
+  <a href="https://modrinth.com/modpack/blood-on-the-clocktower"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg"/></a>
+  <a href="https://bloodontheclocktower.com/pages/community-created-content-policy"><img src="https://release.botc.app/resources/community/ccc-parchment.png" width="150"/></a>
 </p>
 
 A modpack to play Steven Medway's Blood on the Clocktower in Minecraft.
