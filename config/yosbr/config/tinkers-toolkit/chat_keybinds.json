@@ -1,0 +1,36 @@
+{
+  "STORYTELLER": [
+    {
+      "name": "keybinds.tinkerstoolkit.key.ct.nomination",
+      "command": "/noms_menu",
+      "translatable": "YES"
+    },
+    {
+      "name": "keybinds.tinkerstoolkit.key.ct.quick_actions",
+      "command": "/quickactions root",
+      "translatable": "YES"
+    },
+    {
+      "name": "keybinds.tinkerstoolkit.key.ct.toggle_gamemode",
+      "command": "/togglegamemode",
+      "translatable": "YES"
+    }
+  ],
+  "PLAYER": [
+    {
+      "name": "keybinds.tinkerstoolkit.key.ct.grimoire",
+      "command": "/grimoire",
+      "translatable": "YES"
+    },
+    {
+      "name": "keybinds.tinkerstoolkit.key.ct.script",
+      "command": "/script",
+      "translatable": "YES"
+    },
+    {
+      "name": "keybinds.tinkerstoolkit.key.ct.night_chat",
+      "command": "/togglevc",
+      "translatable": "YES"
+    }
+  ]
+}

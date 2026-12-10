@@ -4,13 +4,13 @@ layout-meta {
   identifier = ct-bag
   render_custom_elements_behind_vanilla = false
   last_edited_time = 1784999602428
-  is_enabled = true
+  is_enabled = false
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:c2b36e79-4ba9-47e7-a991-d96a75b7863a-1796018752728] = [groups:][instances:]
+  [loading_requirement_container_meta:05690188-7d4c-41f3-8929-3c1f1a79c0c4-1796899532124] = [groups:][instances:]
 }
 
 customization {

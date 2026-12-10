@@ -176,14 +176,14 @@ data modify storage ct:character_data character_list.traveller set value \
     "beggar",\
     "deviant",\
     "scapegoat",\
-    "gnome"\
+    "gnome",\
+    "bishop",\
+    "voudon"\
 ]
 
 ## NPCs
 data modify storage ct:character_data character_list.npc set value \
 [\
-    "bishop",\
-    "voudon",\
     "zenomancer",\
     "godofug",\
     "ventriloquist",\

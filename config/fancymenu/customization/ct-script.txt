@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-script
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1796018847361
+  last_edited_time = 1796712659504
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:4fc79843-6678-4683-ae2c-3369593fc475-1796018755626] = [groups:][instances:c483fd84-011d-4a83-9850-4604b964ae15-1784085452393;]
+  [loading_requirement_container_meta:9bbaeab4-6c92-4ca0-a50a-4d62a6886108-1796712607960] = [groups:][instances:c483fd84-011d-4a83-9850-4604b964ae15-1784085452393;]
   [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:c483fd84-011d-4a83-9850-4604b964ae15-1784085452393] = script_format:0
 }
 
@@ -557,7 +557,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1082
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 2
   sticky_anchor = false
   anchor_point = top-left
@@ -2770,7 +2770,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1082
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 2
   sticky_anchor = false
   anchor_point = top-left
@@ -2823,7 +2823,7 @@ element {
   markdown_style_block_edge_inset = 1.0
   markdown_style_trim_glyph_spacing = false
   markdown_style_smooth_corners = false
-  markdown_style_text_shadow = false
+  markdown_style_text_shadow = true
   markdown_style_padding = 2.0
   markdown_style_bold_text_color = 
   markdown_style_line_spacing = 1.0
@@ -3577,7 +3577,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1082
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 2
   sticky_anchor = false
   anchor_point = top-left
@@ -4384,7 +4384,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1082
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 2
   sticky_anchor = false
   anchor_point = top-left
@@ -4437,7 +4437,7 @@ element {
   markdown_style_block_edge_inset = 1.0
   markdown_style_trim_glyph_spacing = false
   markdown_style_smooth_corners = false
-  markdown_style_text_shadow = false
+  markdown_style_text_shadow = true
   markdown_style_padding = 2.0
   markdown_style_bold_text_color = 
   markdown_style_line_spacing = 1.0
@@ -7343,7 +7343,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1082
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 2
   sticky_anchor = false
   anchor_point = top-left
@@ -7612,7 +7612,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1082
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 2
   sticky_anchor = false
   anchor_point = top-left
@@ -8150,7 +8150,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1082
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 2
   sticky_anchor = false
   anchor_point = top-left

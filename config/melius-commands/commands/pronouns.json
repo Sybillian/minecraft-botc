@@ -1,12 +1,40 @@
 {
 	"id": "pronouns",
-	"arguments": [
+	"literals": [
 		{
-			"id": "pronouns",
+			"id": "set",
+			"arguments": [
+				{
+					"id": "pronouns",
+					"type": "minecraft:message",
+					"executes": [
+						"function ct:cmd/pronouns/set {pronouns:\"${pronouns}\"}"
+					]
+				}
+			]
+		},
+		{
+			"id": "clear",
 			"type": "minecraft:message",
 			"executes": [
-				"syi pronouns set ${pronouns}"
+				"function ct:cmd/pronouns/clear"
 			]
+		},
+		{
+			"id": "forceclear",
+			"arguments": [
+				{
+					"id": "player",
+					"type": "minecraft:entity players",
+					"executes": [
+						"execute as ${player} run function ct:cmd/pronouns/forceclear"
+					]
+				}
+			],
+			"require": {
+				"type": "operator",
+				"operator": 2
+			}
 		}
 	]
 }

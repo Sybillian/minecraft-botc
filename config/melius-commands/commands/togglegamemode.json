@@ -1,0 +1,6 @@
+{
+	"id": "togglegamemode",
+	"executes": [
+		"function ct:cmd/togglegamemode"
+	]
+}

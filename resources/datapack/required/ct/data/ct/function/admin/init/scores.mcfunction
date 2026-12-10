@@ -22,6 +22,10 @@ scoreboard objectives add vote dummy
 scoreboard objectives add vote_tokens dummy
 scoreboard objectives add vote_value dummy
 
+# Pronouns
+scoreboard objectives add pronouns dummy {"text":""}
+scoreboard objectives setdisplay below_name pronouns
+
 # Numbers used in math operations, specifically for the timer
 # and for calculating vote majority.
 scoreboard players set minute math 60

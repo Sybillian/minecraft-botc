@@ -102,3 +102,4 @@ config/scribble.client.json
 config/serilum/collective.json
 /saves/world/players
 /saves/world/poi
+/config/tinkers-toolkit

@@ -1,11 +1,19 @@
-BotC v1.6.2 - XX XX, 2026
+BotC v1.6.2 - XX XX, 2027
 
 Changes and features:
 - Updated to Minecraft 26.3
 - Added a pop-up and sound for when the Storyteller visits you during the night phase. This appears automatically when a Storyteller is in your house and not in Spectator mode.
 - Added a HUD element displaying the current number of votes as well as the majority required to execute.
+- Added cushions to all the seats around the map.
+- Added a hotkey to toggle between Spectator and Creative mode as the Storyteller.
+- Added new permanent pronoun handling. Your pronouns will now automatically carry over from server to server (but might get cleared in modpack updates) and can be seen from much futher away.
+- Redesigned the main menu!
+- The Request Storyteller Chat button is now hidden for spectators and Storytellers.
 
 Fixed bugs:
 - #206: Innkeeper missing from night order
 - #208: Boomdandy pointing doesn't get shown properly for seats 13-15
+- #209: Cannot see players in voicechat list in greenhouse
 - Barrier particle appears in front of the Inn regardless of players being within.
+- The Voudon and the Pope appear as NPCs when included on a script.
+- Player disconnects cause the Grimoire and radial menus to display the incorrect number of players.

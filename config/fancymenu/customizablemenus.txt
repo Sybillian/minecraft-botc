@@ -6,57 +6,36 @@ de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen {
 de.keksuccino.spiffyhud.customization.SpiffyOverlayScreen {
 }
 
-net.minecraft.class_442 {
+net.minecraft.client.gui.screens.TitleScreen {
 }
 
-net.minecraft.class_442 {
+net.minecraft.client.gui.screens.TitleScreen {
 }
 
-net.minecraft.class_490 {
+net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen {
 }
 
-net.minecraft.class_429 {
+net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen {
 }
 
-net.minecraft.class_408 {
+net.minecraft.client.gui.screens.LevelLoadingScreen {
 }
 
-net.minecraft.class_412 {
+net.minecraft.client.gui.screens.worldselection.SelectWorldScreen {
 }
 
-net.minecraft.class_419 {
-}
-
-net.minecraft.class_500 {
-}
-
-net.minecraft.class_3928 {
-}
-
-net.minecraft.class_526 {
-}
-
-net.minecraft.class_424 {
-}
-
-net.minecraft.class_435 {
-}
-
-net.minecraft.class_524 {
-}
-
-net.minecraft.class_422 {
-}
-
-net.minecraft.class_433 {
-}
-
-net.minecraft.class_8219 {
+net.minecraft.client.gui.screens.PauseScreen {
 }
 
 de.maxhenkel.voicechat.gui.group.GroupScreen {
 }
 
 de.maxhenkel.voicechat.gui.VoiceChatScreen {
+}
+
+net.minecraft.client.gui.screens.ChatScreen {
+}
+
+net.minecraft.client.gui.screens.options.OptionsScreen {
 }
 
