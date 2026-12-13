@@ -12,3 +12,10 @@ Not all issues are bugs! An ultimate goal of this pack is 1:1 parity with the in
 You can check out the Issues page on this repository to see a list of things that need added or changed. If an issue is not already closed or assigned to someone, you can reasonably assume that it's still in need of fixing! Please target pull requests to the upcoming version branch instead of main.
 
 As of right now, I am only accepting pull requests to resolve bug reports, not implementations of new features except as required to fix a bug. This policy is due to the personal "passion project" nature of this pack, and may change in the future.
+
+## Translating Text
+If you would like to help translate UI elements from this pack to your native language, please feel free! The file at `./resources/resourcepack/required/Blood on the Clocktower/assets/minecraft/lang/en_us.json` is the master copy and contains all strings that are currently translatable. There are some strings in the pack that are not yet translatable; please feel free to make pull requests to `main` converting existing texts to localized strings if you'd like to help speed that process along.
+
+Most text from Blood on the Clocktower itself already has official translations that will be added to this pack in the future. That includes character names, abilities, reminder tokens, jinxes, and night order instructions. If you want to help translate those, you should check out [The Pandemonium Institute's translations page](https://translation.botc.app/projects/botc-app/).
+
+**As with everything else in this pack, AI-generated translations are not acceptable.**
