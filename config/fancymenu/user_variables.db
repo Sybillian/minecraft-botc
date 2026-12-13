@@ -50,7 +50,7 @@ variable {
 
 variable {
   name = current_day
-  value = 1
+  value = 0
   reset_on_launch = false
 }
 
@@ -110,7 +110,7 @@ variable {
 
 variable {
   name = showing_first_night_order
-  value = true
+  value = false
   reset_on_launch = false
 }
 
@@ -170,13 +170,13 @@ variable {
 
 variable {
   name = player_15
-  value = Zack
+  value = Nobody!
   reset_on_launch = false
 }
 
 variable {
   name = player_13
-  value = Selina
+  value = Nobody!
   reset_on_launch = false
 }
 
@@ -194,7 +194,7 @@ variable {
 
 variable {
   name = player_14
-  value = Celeste
+  value = Nobody!
   reset_on_launch = false
 }
 
@@ -266,7 +266,7 @@ variable {
 
 variable {
   name = role
-  value = mayor
+  value = none
   reset_on_launch = false
 }
 
@@ -344,7 +344,7 @@ variable {
 
 variable {
   name = player_11
-  value = Sybillian
+  value = Nobody!
   reset_on_launch = false
 }
 
@@ -362,7 +362,7 @@ variable {
 
 variable {
   name = player_12
-  value = anya
+  value = Nobody!
   reset_on_launch = false
 }
 
@@ -374,7 +374,7 @@ variable {
 
 variable {
   name = player_10
-  value = Ari
+  value = Nobody!
   reset_on_launch = false
 }
 
@@ -565,6 +565,12 @@ variable {
 }
 
 variable {
+  name = script_town
+  value = 6
+  reset_on_launch = false
+}
+
+variable {
   name = role_scale
   value = 1
   reset_on_launch = false
@@ -662,7 +668,7 @@ variable {
 
 variable {
   name = toast
-  value = waking
+  value = none
   reset_on_launch = false
 }
 
@@ -986,7 +992,7 @@ variable {
 
 variable {
   name = storyteller
-  value = false
+  value = true
   reset_on_launch = false
 }
 
@@ -1929,7 +1935,7 @@ variable {
 
 variable {
   name = player_1
-  value = Alex
+  value = Nobody!
   reset_on_launch = false
 }
 
@@ -1947,13 +1953,13 @@ variable {
 
 variable {
   name = player_5
-  value = Olivia
+  value = Nobody!
   reset_on_launch = false
 }
 
 variable {
   name = player_4
-  value = Makena
+  value = Nobody!
   reset_on_launch = false
 }
 
@@ -1965,19 +1971,19 @@ variable {
 
 variable {
   name = player_3
-  value = Kai
+  value = Nobody!
   reset_on_launch = false
 }
 
 variable {
   name = player_2
-  value = Shane
+  value = Nobody!
   reset_on_launch = false
 }
 
 variable {
   name = player_9
-  value = Emma
+  value = Nobody!
   reset_on_launch = false
 }
 
@@ -1989,19 +1995,19 @@ variable {
 
 variable {
   name = player_8
-  value = Will
+  value = Nobody!
   reset_on_launch = false
 }
 
 variable {
   name = player_7
-  value = Sunny
+  value = Nobody!
   reset_on_launch = false
 }
 
 variable {
   name = player_6
-  value = efe
+  value = Nobody!
   reset_on_launch = false
 }
 
@@ -2139,7 +2145,7 @@ variable {
 
 variable {
   name = game_active
-  value = true
+  value = false
   reset_on_launch = false
 }
 
@@ -2367,7 +2373,7 @@ variable {
 
 variable {
   name = script_json
-  value = [{"id":"_meta","name":"Words with Friends","author":"Schnauzer","firstNight":["dusk","yaggababble","magician","minioninfo","demoninfo","marionette","godfather","preacher","pukka","amnesiac","butler","noble","balloonist","villageidiot","ogre","highpriestess","dawn"]},"noble","highpriestess","preacher","balloonist","villageidiot","acrobat","savant","fisherman","slayer","princess","soldier","magician","amnesiac","butler","ogre","recluse","sweetheart","godfather","assassin","scarletwoman","marionette","yaggababble","pukka","imp","vigormortis","gunslinger","deviant","scapegoat","gnome","djinn"]
+  value = [{"id":"_meta","name":"Laissez un Faire","author":"Steven Medway"},"balloonist","savant","artist","fisherman","cannibal","amnesiac","lunatic","mutant","widow","goblin","leviathan"]
   reset_on_launch = false
 }
 
@@ -2667,7 +2673,7 @@ variable {
 
 variable {
   name = phase
-  value = 4
+  value = 0
   reset_on_launch = false
 }
 
@@ -2805,7 +2811,7 @@ variable {
 
 variable {
   name = editing_bluff
-  value = 3
+  value = 1
   reset_on_launch = false
 }
 
@@ -2979,7 +2985,7 @@ variable {
 
 variable {
   name = editing_player
-  value = 15
+  value = 2
   reset_on_launch = false
 }
 

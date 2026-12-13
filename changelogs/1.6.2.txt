@@ -7,7 +7,7 @@
 - Added cushions to all the seats around the map.
 - Added a hotkey to toggle between Spectator and Creative mode as the Storyteller.
 - Added new permanent pronoun handling. Your pronouns will now automatically carry over from server to server (but may very well get cleared in modpack updates) and can be seen from much futher away.
-- The Request Storyteller Chat button is now hidden for spectators and Storytellers.
+- The Request Storyteller Chat button is now hidden for Storytellers and players in spectator mode.
 - The `/whisper` command can now be run with `/w`, and only autocompletes usernames you can actually whisper to. Courtesy of Jvkeh!
 
 ### Many menus have been totally redone, in some cases with new functionality:
