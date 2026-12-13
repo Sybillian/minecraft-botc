@@ -1,22 +1,23 @@
-BotC v1.6.2 - XX XX, 2027
+# BotC v1.6.2 - XX XX, 2027
 
-Changes and features:
+## Changes and features
 - Updated to Minecraft 26.3
 - Added a new, slightly more gothic-themed logo.
 - Added a pop-up and sound for when the Storyteller visits you during the night phase. This appears automatically when a Storyteller is in your house and not in Spectator mode.
-- Added a HUD element displaying the current number of votes as well as the majority required to execute.
 - Added cushions to all the seats around the map.
 - Added a hotkey to toggle between Spectator and Creative mode as the Storyteller.
 - Added new permanent pronoun handling. Your pronouns will now automatically carry over from server to server (but might get cleared in modpack updates) and can be seen from much futher away.
 - The Request Storyteller Chat button is now hidden for spectators and Storytellers.
 
-- Many menus have been totally redone:
-- Main Menu
+### Many menus have been totally redone, in some cases with new functionality:
+- Main Menu, Credits, & Changelog
     - Features a darker, more gothic design with less wasted space.
-- Options Menus
-    - Adapted to include the friends button from modern versions.
-    - BotC Options is now labeled Modpack Options.
-    - The Modpack Options screen uses the same theming as the new main menu and has handy links to mod-specific screens.
+    - Credits & Changelog use FancyMenu's new Markdown formatter and as such look much nicer overall.
+- Pause/Options Menus
+    - The pause menu now opens a thematically-consistent custom version.
+    - This custom version removes some vanilla buttons that aren't useful in this context and lets you quickly access Clocktower Options (formerly BotC Options).
+    - You can still get to the vanilla options menu, and all the removed buttons from the main menu are there. No lost functionality!
+    - The Clocktower Options screen uses the same theming as the new main menu and has handy links to mod-specific screens that you might be likely to need.
 - The Grimoire
     - Role icons can no longer fully overlap with a player's colored spot.
     - Player pronouns now display below their name in the Grimoire.
@@ -28,11 +29,13 @@ Changes and features:
 - Voting HUD
     - Now uses a custom screen instead of a vanilla bossbar.
     - Shows a checkmark or an X below the faces of players.
+    - Added a HUD element at the bottom of the screen displaying the current number of votes as well as the majority required to execute.
+    - If you are a Storyteller and open chat while this element is visible, it will contain relevant controls (Mark, Clear Mark, Close).
 
-Technical Changes:
+## Technical Changes
 - There is no longer a seperation "player grimoire" and "storyteller grimoire" menu.
 
-Fixed bugs:
+## Fixed bugs
 - #206: Innkeeper missing from night order
 - #208: Boomdandy pointing doesn't get shown properly for seats 13-15
 - #209: Cannot see players in voicechat list in greenhouse

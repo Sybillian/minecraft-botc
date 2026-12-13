@@ -464,7 +464,7 @@ variable {
 
 variable {
   name = quickaction
-  value = none
+  value = banshee
   reset_on_launch = false
 }
 
@@ -1233,7 +1233,7 @@ variable {
 
 variable {
   name = day_start
-  value = 13:23
+  value = 18:55
   reset_on_launch = false
 }
 
@@ -2799,7 +2799,7 @@ variable {
 
 variable {
   name = editing_bluff
-  value = 1
+  value = 3
   reset_on_launch = false
 }
 
@@ -2973,7 +2973,7 @@ variable {
 
 variable {
   name = editing_player
-  value = 15
+  value = 1
   reset_on_launch = false
 }
 

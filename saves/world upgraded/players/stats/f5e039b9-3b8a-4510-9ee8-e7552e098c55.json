@@ -1,11 +1,11 @@
 {
   "stats": {
     "minecraft:custom": {
-      "minecraft:time_since_rest": 229281,
-      "minecraft:total_world_time": 290673,
-      "minecraft:leave_game": 5,
-      "minecraft:play_time": 229281,
-      "minecraft:time_since_death": 229281
+      "minecraft:time_since_rest": 229342,
+      "minecraft:total_world_time": 290734,
+      "minecraft:leave_game": 6,
+      "minecraft:play_time": 229342,
+      "minecraft:time_since_death": 229342
     },
     "minecraft:used": {
       "minecraft:carrot_on_a_stick": 3

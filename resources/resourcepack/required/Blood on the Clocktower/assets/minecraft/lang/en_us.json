@@ -52,10 +52,10 @@
     "clocktower.ui.update_available": "Update available!",
     "clocktower.ui.botc": "BotC",
     // Options Menu
-    "clocktower.button.botc_options.label": "Modpack Options",
+    "clocktower.button.botc_options.label": "Clocktower Options",
     "clocktower.button.botc_options.hint": "Edit BotC game settings.",
     "clocktower.button.botc_options.hint_alt": "This menu is only accessible while in a world.",
-    "clocktower.button.credits.label": "Modpack Credits",
+    "clocktower.button.credits.label": "Credits",
     // Controls
     "key.category.tinkerstoolkit.storyteller": "§c§l§nClocktower - Storyteller§r",
     "key.category.tinkerstoolkit.player": "§c§l§nClocktower - Player§r",

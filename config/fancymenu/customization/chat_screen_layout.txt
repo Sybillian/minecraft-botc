@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = chat_screen
   render_custom_elements_behind_vanilla = true
-  last_edited_time = 1796899531958
+  last_edited_time = 1797148588334
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:1e87dcec-8748-48b5-b909-65eb4261bd1e-1796899513375] = [groups:][instances:]
+  [loading_requirement_container_meta:ac4686a2-2fca-4625-a88e-24d29f688a80-1797148576804] = [groups:][instances:]
 }
 
 menu_background {
@@ -821,12 +821,20 @@ element {
 
 element {
   button_element_executable_block_identifier = afbc2616-8ef6-455c-80a4-cddef708d02e-1751840904845
+  [executable_action_instance:8f31558e-8cdf-4e70-a511-92ab107c6e16-1797148050310][action_type:sendmessage] = /function ct:item/regress_phase
+  [executable_block:4fc0c147-2e47-4b44-81ea-26b15cb0475d-1797147961432][type:if] = [executables:8f31558e-8cdf-4e70-a511-92ab107c6e16-1797148050310;][appended:6b596ce5-ab18-43a2-b86b-657d287a6237-1797147975630]
   [executable_action_instance:32a65f59-5674-41e7-b9c1-8560ab1ff85b-1752030151898][action_type:sendmessage] = /function ct:item/advance_phase
-  [executable_block:afbc2616-8ef6-455c-80a4-cddef708d02e-1751840904845][type:generic] = [executables:32a65f59-5674-41e7-b9c1-8560ab1ff85b-1752030151898;]
+  [executable_block:6b596ce5-ab18-43a2-b86b-657d287a6237-1797147975630][type:else] = [executables:32a65f59-5674-41e7-b9c1-8560ab1ff85b-1752030151898;]
+  [if_executable_block_body:4fc0c147-2e47-4b44-81ea-26b15cb0475d-1797147961432] = fb53835a-57be-41ff-a7e4-b74eb156d5bf-1797147946073
+  [loading_requirement_container_meta:fb53835a-57be-41ff-a7e4-b74eb156d5bf-1797147946073] = [groups:][instances:7ba913bb-cb42-4652-a4a2-fc8a4b1abe9d-1797147947550;]
+  [loading_requirement:is_key_pressed][requirement_mode:if][req_id:7ba913bb-cb42-4652-a4a2-fc8a4b1abe9d-1797147947550] = 225
+  [if_executable_block_collapsed:4fc0c147-2e47-4b44-81ea-26b15cb0475d-1797147961432] = false
+  [executable_block:afbc2616-8ef6-455c-80a4-cddef708d02e-1751840904845][type:generic] = [executables:4fc0c147-2e47-4b44-81ea-26b15cb0475d-1797147961432;]
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
+  description = Hold Left Shift to regress the phase instead.
   label = Advance Phase
   navigatable = false
   widget_active_state_requirement_container_identifier = 59bc1d6d-d710-494b-b571-199be4c0f903-1751840904845
@@ -996,15 +1004,15 @@ element {
 }
 
 vanilla_button {
-  button_element_executable_block_identifier = 570d7050-a71e-4b3e-92db-ac2ea333c5be-1752613005837
-  [executable_block:570d7050-a71e-4b3e-92db-ac2ea333c5be-1752613005837][type:generic] = [executables:]
+  button_element_executable_block_identifier = 2307607d-53c9-4859-81ba-a555f8aae85d-1752613005837
+  [executable_block:2307607d-53c9-4859-81ba-a555f8aae85d-1752613005837][type:generic] = [executables:]
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   navigatable = true
-  widget_active_state_requirement_container_identifier = b16e7d90-2fea-4ffb-9d2c-531fd63e06a3-1752613005837
-  [loading_requirement_container_meta:b16e7d90-2fea-4ffb-9d2c-531fd63e06a3-1752613005837] = [groups:][instances:]
+  widget_active_state_requirement_container_identifier = 7479e4c6-4e18-4ef8-bbea-7adcccecf923-1752613005837
+  [loading_requirement_container_meta:7479e4c6-4e18-4ef8-bbea-7adcccecf923-1752613005837] = [groups:][instances:]
   is_template = false
   template_apply_width = false
   template_apply_height = false
@@ -1016,24 +1024,24 @@ vanilla_button {
   template_share_with = buttons
   nine_slice_slider_handle = false
   element_type = vanilla_button
-  instance_identifier = 977963
+  instance_identifier = 4988
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1084
-  auto_sizing_base_gui_scale = 0
+  auto_sizing_base_screen_height = 1080
+  auto_sizing_base_gui_scale = 4
   sticky_anchor = false
   anchor_point = vanilla
-  x = 457
-  y = 233
-  width = 20
-  height = 20
+  x = 4
+  y = 258
+  width = 476
+  height = 12
   stay_on_screen = true
-  element_loading_requirement_container_identifier = b2604e05-8f41-4369-a7d4-afe71b593c68-1752613005837
-  [loading_requirement_container_meta:b2604e05-8f41-4369-a7d4-afe71b593c68-1752613005837] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 5b814fc6-a44c-49b7-9fcd-daa3f67ebf4e-1752613005837
+  [loading_requirement_container_meta:5b814fc6-a44c-49b7-9fcd-daa3f67ebf4e-1752613005837] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -1082,15 +1090,15 @@ vanilla_button {
 }
 
 vanilla_button {
-  button_element_executable_block_identifier = 2307607d-53c9-4859-81ba-a555f8aae85d-1752613005837
-  [executable_block:2307607d-53c9-4859-81ba-a555f8aae85d-1752613005837][type:generic] = [executables:]
+  button_element_executable_block_identifier = 570d7050-a71e-4b3e-92db-ac2ea333c5be-1752613005837
+  [executable_block:570d7050-a71e-4b3e-92db-ac2ea333c5be-1752613005837][type:generic] = [executables:]
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   navigatable = true
-  widget_active_state_requirement_container_identifier = 7479e4c6-4e18-4ef8-bbea-7adcccecf923-1752613005837
-  [loading_requirement_container_meta:7479e4c6-4e18-4ef8-bbea-7adcccecf923-1752613005837] = [groups:][instances:]
+  widget_active_state_requirement_container_identifier = b16e7d90-2fea-4ffb-9d2c-531fd63e06a3-1752613005837
+  [loading_requirement_container_meta:b16e7d90-2fea-4ffb-9d2c-531fd63e06a3-1752613005837] = [groups:][instances:]
   is_template = false
   template_apply_width = false
   template_apply_height = false
@@ -1102,24 +1110,24 @@ vanilla_button {
   template_share_with = buttons
   nine_slice_slider_handle = false
   element_type = vanilla_button
-  instance_identifier = 4988
+  instance_identifier = 977963
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1083
+  auto_sizing_base_screen_height = 1084
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = vanilla
-  x = 4
-  y = 258
-  width = 476
-  height = 12
+  x = 457
+  y = 233
+  width = 20
+  height = 20
   stay_on_screen = true
-  element_loading_requirement_container_identifier = 5b814fc6-a44c-49b7-9fcd-daa3f67ebf4e-1752613005837
-  [loading_requirement_container_meta:5b814fc6-a44c-49b7-9fcd-daa3f67ebf4e-1752613005837] = [groups:][instances:]
+  element_loading_requirement_container_identifier = b2604e05-8f41-4369-a7d4-afe71b593c68-1752613005837
+  [loading_requirement_container_meta:b2604e05-8f41-4369-a7d4-afe71b593c68-1752613005837] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
