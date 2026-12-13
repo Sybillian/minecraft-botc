@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-grimoire
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797147373291
+  last_edited_time = 1797156542738
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:0d9d2b43-ad34-4556-ad0c-41acf29cf9cb-1797147361015] = [groups:][instances:]
+  [loading_requirement_container_meta:6389bfad-4a8a-432d-ba2f-27881a2442c0-1797156479345] = [groups:][instances:]
 }
 
 customization {
@@ -645,7 +645,7 @@ element {
 
 element {
   interactable = true
-  source = First Night Order
+  source = {"placeholder":"local","values":{"key":"clocktower.ui.first_night_order"}}
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true
@@ -653,7 +653,7 @@ element {
   instance_identifier = a5153b74-d406-415a-9f06-03c38138a4d1-1754435153814
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -923,7 +923,7 @@ element {
   custom_element_layer_name = Role Name 0
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -1194,7 +1194,7 @@ element {
   custom_element_layer_name = Role Name 1
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -1465,7 +1465,7 @@ element {
   custom_element_layer_name = Role Name 2
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -1736,7 +1736,7 @@ element {
   custom_element_layer_name = Role Name 3
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -2007,7 +2007,7 @@ element {
   custom_element_layer_name = Role Name 4
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -2278,7 +2278,7 @@ element {
   custom_element_layer_name = Role Name 5
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -2549,7 +2549,7 @@ element {
   custom_element_layer_name = Role Name 6
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -2820,7 +2820,7 @@ element {
   custom_element_layer_name = Role Name 7
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -3091,7 +3091,7 @@ element {
   custom_element_layer_name = Role Name 8
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -3362,7 +3362,7 @@ element {
   custom_element_layer_name = Role Name 9
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -3633,7 +3633,7 @@ element {
   custom_element_layer_name = Role Name 10
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -3904,7 +3904,7 @@ element {
   custom_element_layer_name = Role Name 11
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -4175,7 +4175,7 @@ element {
   custom_element_layer_name = Role Name 12
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -4446,7 +4446,7 @@ element {
   custom_element_layer_name = Role Name 13
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -4717,7 +4717,7 @@ element {
   custom_element_layer_name = Role Name 14
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -4988,7 +4988,7 @@ element {
   custom_element_layer_name = Role Name 15
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -5259,7 +5259,7 @@ element {
   custom_element_layer_name = Role Name 16
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -5530,7 +5530,7 @@ element {
   custom_element_layer_name = Role Name 17
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -5801,7 +5801,7 @@ element {
   custom_element_layer_name = Role Name 18
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -6072,7 +6072,7 @@ element {
   custom_element_layer_name = Role Name 19
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -6343,7 +6343,7 @@ element {
   custom_element_layer_name = Role Name 20
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -6614,7 +6614,7 @@ element {
   custom_element_layer_name = Role Name 21
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -6885,7 +6885,7 @@ element {
   custom_element_layer_name = Role Name 22
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -7156,7 +7156,7 @@ element {
   custom_element_layer_name = Role Name 23
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -7427,7 +7427,7 @@ element {
   custom_element_layer_name = Role Name 24
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -7698,7 +7698,7 @@ element {
   custom_element_layer_name = Role Name 25
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -10415,7 +10415,7 @@ element {
 
 element {
   interactable = true
-  source = |||%n%Other Nights Order%n%|||
+  source = |||%n%{"placeholder":"local","values":{"key":"clocktower.ui.other_nights_order"}}%n%|||
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true
@@ -10423,7 +10423,7 @@ element {
   instance_identifier = d0a7da51-3548-4350-b3a4-7cdc6884933e-1797132534913
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -10693,7 +10693,7 @@ element {
   custom_element_layer_name = Role Name 1
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -10963,7 +10963,7 @@ element {
   custom_element_layer_name = Role Name 2
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -11233,7 +11233,7 @@ element {
   custom_element_layer_name = Role Name 3
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -11503,7 +11503,7 @@ element {
   custom_element_layer_name = Role Name 4
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -11773,7 +11773,7 @@ element {
   custom_element_layer_name = Role Name 5
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -12043,7 +12043,7 @@ element {
   custom_element_layer_name = Role Name 6
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -12313,7 +12313,7 @@ element {
   custom_element_layer_name = Role Name 7
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -12583,7 +12583,7 @@ element {
   custom_element_layer_name = Role Name 8
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -12853,7 +12853,7 @@ element {
   custom_element_layer_name = Role Name 9
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -13123,7 +13123,7 @@ element {
   custom_element_layer_name = Role Name 10
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -13393,7 +13393,7 @@ element {
   custom_element_layer_name = Role Name 11
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -13663,7 +13663,7 @@ element {
   custom_element_layer_name = Role Name 12
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -13933,7 +13933,7 @@ element {
   custom_element_layer_name = Role Name 13
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -14203,7 +14203,7 @@ element {
   custom_element_layer_name = Role Name 14
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -14473,7 +14473,7 @@ element {
   custom_element_layer_name = Role Name 15
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -14743,7 +14743,7 @@ element {
   custom_element_layer_name = Role Name 16
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -15013,7 +15013,7 @@ element {
   custom_element_layer_name = Role Name 17
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -15283,7 +15283,7 @@ element {
   custom_element_layer_name = Role Name 18
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -15553,7 +15553,7 @@ element {
   custom_element_layer_name = Role Name 19
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -15823,7 +15823,7 @@ element {
   custom_element_layer_name = Role Name 20
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -16093,7 +16093,7 @@ element {
   custom_element_layer_name = Role Name 21
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -16363,7 +16363,7 @@ element {
   custom_element_layer_name = Role Name 22
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -16633,7 +16633,7 @@ element {
   custom_element_layer_name = Role Name 23
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -16903,7 +16903,7 @@ element {
   custom_element_layer_name = Role Name 24
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -17173,7 +17173,7 @@ element {
   custom_element_layer_name = Role Name 25
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -19718,7 +19718,7 @@ element {
   custom_element_layer_name = Role Name 0
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920

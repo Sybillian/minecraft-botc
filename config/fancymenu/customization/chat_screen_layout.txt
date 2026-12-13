@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = chat_screen
   render_custom_elements_behind_vanilla = true
-  last_edited_time = 1797148588334
+  last_edited_time = 1797157240162
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:ac4686a2-2fca-4625-a88e-24d29f688a80-1797148576804] = [groups:][instances:]
+  [loading_requirement_container_meta:aee198eb-74fa-47fe-b65e-4b5690a995e1-1797156858679] = [groups:][instances:]
 }
 
 menu_background {

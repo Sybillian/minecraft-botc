@@ -16,6 +16,9 @@ tellraw @s[tag=!storyteller,tag=!spectator,scores={reveal_cd=1}] [{"translate":"
 execute as @a at @s run function ct:loop/player/night
 function ct:util/timer/end
 
+execute as @a[tag=!storyteller,tag=!spectator,tag=!getting_visited,scores={vc=1..15}] at @s if score @e[tag=storyteller,limit=1,sort=nearest] vc = @s vc run function ct:util/toast/wake
+execute as @a[tag=!storyteller,tag=!spectator,tag=getting_visited] unless score @e[tag=storyteller,limit=1,sort=nearest] vc = @s vc run function ct:util/toast/clear
+
 ## Window/Door Particles
 # Red
 particle minecraft:dust{scale:4,color:0} 80.81 77.91 109 0 0.5 0.6 1 3 normal @a[scores={vc=1},team=01_red]

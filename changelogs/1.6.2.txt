@@ -3,11 +3,12 @@
 ## Changes and features
 - Updated to Minecraft 26.3
 - Added a new, slightly more gothic-themed logo.
-- Added a pop-up and sound for when the Storyteller visits you during the night phase. This appears automatically when a Storyteller is in your house and not in Spectator mode.
+- Added a pop-up and sound for when the Storyteller visits you during the night phase. This appears automatically when a Storyteller is in your house and not in Spectator mode and you are in the Night Chat.
 - Added cushions to all the seats around the map.
 - Added a hotkey to toggle between Spectator and Creative mode as the Storyteller.
-- Added new permanent pronoun handling. Your pronouns will now automatically carry over from server to server (but might get cleared in modpack updates) and can be seen from much futher away.
+- Added new permanent pronoun handling. Your pronouns will now automatically carry over from server to server (but may very well get cleared in modpack updates) and can be seen from much futher away.
 - The Request Storyteller Chat button is now hidden for spectators and Storytellers.
+- The `/whisper` command can now be run with `/w`, and only autocompletes usernames you can actually whisper to. Courtesy of Jvkeh!
 
 ### Many menus have been totally redone, in some cases with new functionality:
 - Main Menu, Credits, & Changelog
@@ -20,8 +21,9 @@
     - The Clocktower Options screen uses the same theming as the new main menu and has handy links to mod-specific screens that you might be likely to need.
 - The Grimoire
     - Role icons can no longer fully overlap with a player's colored spot.
-    - Player pronouns now display below their name in the Grimoire.
     - The night order displays on either side of the Grimoire, and can be toggled on and off.
+    - Player pronouns now display below their name in the Grimoire.
+    - The Storyteller can now change the displayed day number (in the Grimoire and the bottom right of your screen) by clicking it in the Grimoire.
     - A player's death shroud now indicates whether they have a vote token (blue) or not (grey).
 - The Script
     - Non-NPC characters now live in a scrollable list, which resizes based on how many of each character type there are. No more awkward Phobos layout!
@@ -44,3 +46,4 @@
 - Player disconnects cause the Grimoire and radial menus to display the incorrect number of players.
 - 15th character icon can be interacted with even if it is not visible.
 - Reminder tokens for seats 13-15 aren't cleared on game reset.
+- A vanilla loading screen flickers in briefly when joining a server or world.

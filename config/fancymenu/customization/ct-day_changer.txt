@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-grimoire
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797147721461
+  last_edited_time = 1797156858671
   is_enabled = false
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 1
-  [loading_requirement_container_meta:de9ec84f-b60d-4ff4-b9dd-e65ee1875975-1797150878861] = [groups:][instances:]
+  [loading_requirement_container_meta:f314a63c-523a-488f-a5d9-5e70bf652d11-1797156858836] = [groups:][instances:]
 }
 
 customization {
@@ -616,7 +616,7 @@ element {
 
 element {
   interactable = true
-  source = ^^^%n%Change the current day number (currently $$current_day) to:%n%^^^
+  source = ^^^%n%Change the displayed day number (currently $$current_day) to:%n%^^^
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true

@@ -1,28 +1,37 @@
 {
   "stats": {
     "minecraft:custom": {
-      "minecraft:time_since_rest": 479685,
-      "minecraft:walk_one_cm": 54122,
-      "minecraft:leave_game": 24,
+      "minecraft:time_since_rest": 509804,
+      "minecraft:walk_one_cm": 69431,
+      "minecraft:leave_game": 25,
       "minecraft:interact_with_lectern": 1,
-      "minecraft:play_time": 479685,
+      "minecraft:play_time": 509804,
       "minecraft:damage_dealt": 0,
-      "minecraft:jump": 713,
-      "minecraft:time_since_death": 479685,
+      "minecraft:jump": 787,
+      "minecraft:time_since_death": 509804,
       "minecraft:drop": 1,
-      "minecraft:sprint_one_cm": 97084,
+      "minecraft:sprint_one_cm": 119941,
       "minecraft:open_chest": 3,
       "minecraft:fall_one_cm": 1492,
-      "minecraft:total_world_time": 943628,
-      "minecraft:fly_one_cm": 379701,
+      "minecraft:total_world_time": 1019754,
+      "minecraft:fly_one_cm": 418353,
       "minecraft:crouch_one_cm": 14,
-      "minecraft:sneak_time": 161,
+      "minecraft:sneak_time": 164,
       "minecraft:climb_one_cm": 357
+    },
+    "minecraft:picked_up": {
+      "minecraft:carrot_on_a_stick": 1,
+      "minecraft:black_cushion": 2,
+      "minecraft:red_cushion": 1,
+      "minecraft:white_cushion": 3
+    },
+    "minecraft:dropped": {
+      "minecraft:carrot_on_a_stick": 1
     },
     "minecraft:used": {
       "minecraft:black_cushion": 5,
       "minecraft:purple_cushion": 2,
-      "minecraft:brown_cushion": 14,
+      "minecraft:brown_cushion": 16,
       "minecraft:pink_wool_slab": 3,
       "minecraft:white_cushion": 2,
       "minecraft:jungle_door": 1,
@@ -32,7 +41,7 @@
       "minecraft:pink_wool_stairs": 7,
       "minecraft:item_frame": 3,
       "minecraft:cyan_cushion": 3,
-      "minecraft:carrot_on_a_stick": 136,
+      "minecraft:carrot_on_a_stick": 147,
       "minecraft:red_cushion": 2,
       "minecraft:magenta_cushion": 1,
       "minecraft:white_wool_stairs": 5,
@@ -50,15 +59,6 @@
       "minecraft:light_blue_cushion": 2,
       "minecraft:green_cushion": 1,
       "minecraft:orange_wool": 1
-    },
-    "minecraft:dropped": {
-      "minecraft:carrot_on_a_stick": 1
-    },
-    "minecraft:picked_up": {
-      "minecraft:carrot_on_a_stick": 1,
-      "minecraft:black_cushion": 2,
-      "minecraft:red_cushion": 1,
-      "minecraft:white_cushion": 3
     }
   },
   "DataVersion": 5023

@@ -1,11 +1,12 @@
 {
   "stats": {
     "minecraft:custom": {
-      "minecraft:time_since_rest": 246493,
-      "minecraft:total_world_time": 316879,
-      "minecraft:leave_game": 6,
-      "minecraft:play_time": 246493,
-      "minecraft:time_since_death": 246493
+      "minecraft:time_since_rest": 264997,
+      "minecraft:fall_one_cm": 291,
+      "minecraft:total_world_time": 367618,
+      "minecraft:leave_game": 7,
+      "minecraft:play_time": 264997,
+      "minecraft:time_since_death": 264997
     },
     "minecraft:used": {
       "minecraft:writable_book": 1,

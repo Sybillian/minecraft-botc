@@ -167,5 +167,11 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/map": {
+    "criteria": {
+      "has_compass": "2026-12-13 21:26:55 +1100"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }

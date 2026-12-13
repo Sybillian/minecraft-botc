@@ -27,6 +27,15 @@
             }
         ]
     },
+    "clocktower.st_visit": {
+        "subtitle": "Storyteller Visits",
+        "sounds": [
+            {
+                "name": "ct:clocktower/st_visit",
+                "volume": 0.5
+            }
+        ]
+    },
     "clocktower.leviathan": {
         "subtitle": "§eLeviathan Announced§r",
         "sounds": [
