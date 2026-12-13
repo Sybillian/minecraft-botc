@@ -1,5 +1,5 @@
-execute if score @s[tag=!storyteller,tag=!spectator,tag=universal_vc] vc = @s id run title @s actionbar [{text:"Everyone",color:green},{text:" can hear you. ",color:white},{text:"Press ENTER to toggle.",color:white}]
-execute if score @s[tag=!storyteller,tag=!spectator,tag=!universal_vc] vc = @s id run title @s actionbar [{text:"Only the Storyteller",color:red},{text:" can hear you. ",color:white},{text:"Press ENTER to toggle.",color:white}]
+execute if score @s[tag=!storyteller,tag=!spectator,tag=universal_vc] vc = @s id run title @s actionbar [{"translate":"clocktower.notice.night_chat.player.enabled","color":"white","bold":false,with:[{"keybind": "Toggle Night Voice Chat"}]}]
+execute if score @s[tag=!storyteller,tag=!spectator,tag=!universal_vc] vc = @s id run title @s actionbar [{"translate":"clocktower.notice.night_chat.player.disabled","color":"white","bold":false,with:[{"keybind": "Toggle Night Voice Chat"}]}]
 
 execute as @s[tag=storyteller,tag=universal_vc] unless entity @a[tag=!storyteller,tag=!spectator,scores={vc=0}] run title @s actionbar [{"translate":"clocktower.notice.night_chat.storyteller.enabled","color":"white","bold":false,with:[{"keybind": "Toggle Night Voice Chat"}]}]
 execute as @s[tag=storyteller,tag=!universal_vc] unless entity @a[tag=!storyteller,tag=!spectator,scores={vc=0}] run title @s actionbar [{"translate":"clocktower.notice.night_chat.storyteller.disabled","color":"white","bold":false,with:[{"keybind": "Toggle Night Voice Chat"}]}]

@@ -109,6 +109,12 @@ variable {
 }
 
 variable {
+  name = showing_first_night_order
+  value = false
+  reset_on_launch = false
+}
+
+variable {
   name = balloonist
   value = 0
   reset_on_launch = false
@@ -494,6 +500,12 @@ variable {
 
 variable {
   name = wizard
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = votes
   value = 0
   reset_on_launch = false
 }
@@ -931,6 +943,12 @@ variable {
 }
 
 variable {
+  name = majority
+  value = 10
+  reset_on_launch = false
+}
+
+variable {
   name = p3_r4_icon
   value = none
   reset_on_launch = false
@@ -1137,7 +1155,7 @@ variable {
 
 variable {
   name = minion_count
-  value = 2
+  value = 3
   reset_on_launch = false
 }
 
@@ -1215,7 +1233,7 @@ variable {
 
 variable {
   name = day_start
-  value = 21:46
+  value = 13:23
   reset_on_launch = false
 }
 
@@ -2055,7 +2073,7 @@ variable {
 
 variable {
   name = town_count
-  value = 7
+  value = 9
   reset_on_launch = false
 }
 
@@ -2241,7 +2259,7 @@ variable {
 
 variable {
   name = player_count
-  value = 12
+  value = 15
   reset_on_launch = false
 }
 
@@ -2278,6 +2296,12 @@ variable {
 variable {
   name = day_minutes
   value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = current_nominator
+  value = Steve
   reset_on_launch = false
 }
 
@@ -2367,7 +2391,7 @@ variable {
 
 variable {
   name = stored_player_count
-  value = 12
+  value = 15
   reset_on_launch = false
 }
 
@@ -2511,7 +2535,7 @@ variable {
 
 variable {
   name = editing_reminder
-  value = 2
+  value = 1
   reset_on_launch = false
 }
 
@@ -2888,6 +2912,12 @@ variable {
 }
 
 variable {
+  name = showing_other_night_order
+  value = false
+  reset_on_launch = false
+}
+
+variable {
   name = fisherman
   value = 0
   reset_on_launch = false
@@ -2943,7 +2973,7 @@ variable {
 
 variable {
   name = editing_player
-  value = 1
+  value = 15
   reset_on_launch = false
 }
 
@@ -3046,6 +3076,12 @@ variable {
 variable {
   name = p5_r2_text
   value = none
+  reset_on_launch = false
+}
+
+variable {
+  name = showing_night_order
+  value = false
   reset_on_launch = false
 }
 

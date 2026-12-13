@@ -155,5 +155,17 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/redstone": {
+    "criteria": {
+      "has_redstone_block": "2026-12-11 06:09:53 +1100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/glow_item_frame": {
+    "criteria": {
+      "has_item_frame": "2026-12-13 12:12:02 +1100"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }
