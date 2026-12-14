@@ -5,10 +5,15 @@
 - Added a new, slightly more gothic-themed logo.
 - Added a pop-up and sound for when the Storyteller visits you during the night phase. This appears automatically when a Storyteller is in your house and not in Spectator mode and you are in the Night Chat.
 - Added cushions to all the seats around the map.
-- Added a hotkey to toggle between Spectator and Creative mode as the Storyteller.
+- Storytellers can now fly regardless of gamemode, so are not generally put in Creative mode anymore. (thanks @Jvkeh!)
+- Added a hotkey to toggle between Spectator and Adventure mode as the Storyteller.
 - Added new permanent pronoun handling. Your pronouns will now automatically carry over from server to server (but may very well get cleared in modpack updates) and can be seen from much futher away.
 - The Request Storyteller Chat button is now hidden for Storytellers and players in spectator mode.
-- The `/whisper` command can now be run with `/w`, and only autocompletes usernames you can actually whisper to. Courtesy of Jvkeh!
+- `/whisper` command changes, all courtesy of Jvkeh:
+    - The `/whisper` command can now be run with `/w`.
+    - When typing the command, only players you can actually whisper to are suggested.
+    - Whispers sent to you have the sender & recipient in yellow to stick out a bit better in chat.
+    - If you click a received whisper, it will automatically suggest a reply to the sender.
 
 ### Many menus have been totally redone, in some cases with new functionality:
 - Main Menu, Credits, & Changelog
@@ -17,8 +22,9 @@
 - Pause/Options Menus
     - The pause menu now opens a thematically-consistent custom version.
     - This custom version removes some vanilla buttons that aren't useful in this context and lets you quickly access Clocktower Options (formerly BotC Options).
-    - You can still get to the vanilla options menu, and all the removed buttons from the main menu are there. No lost functionality!
+    - You can still get to the vanilla options menu, and all the removed buttons from the main menu are there. No lost functionality if you really want to see how many times you've jumped!
     - The Clocktower Options screen uses the same theming as the new main menu and has handy links to mod-specific screens that you might be likely to need.
+    - The Controls screen now displays Clocktower-related controls at the top, and by default hides some mod-specific controls that shouldn't be accessible. (thanks @Jvkeh!)
 - The Grimoire
     - Role icons can no longer fully overlap with a player's colored spot.
     - The night order displays on either side of the Grimoire, and can be toggled on and off.
@@ -34,10 +40,15 @@
     - Added a HUD element at the bottom of the screen displaying the current number of votes as well as the majority required to execute.
     - If you are a Storyteller and open chat while this element is visible, it will contain relevant controls (Mark, Clear Mark, Close).
 
+> [!NOTE]
+> Some of these screens still have planned changes, as do some screens that haven't yet been changed. If you have suggestions, ideas, or feedback, please join the Discord and let me know!
+
 ## Technical Changes
 - There is no longer a seperation "player grimoire" and "storyteller grimoire" menu.
 
 ## Fixed bugs
+- #137: Pronouns display particularly small
+- #183: /whisper does not send when the message has quotation marks (thanks @Jvkeh!)
 - #206: Innkeeper missing from night order
 - #208: Boomdandy pointing doesn't get shown properly for seats 13-15
 - #209: Cannot see players in voicechat list in greenhouse
