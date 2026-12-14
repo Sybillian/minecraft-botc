@@ -219,8 +219,8 @@
     // COMMANDS
     //
     // MOTD
-    "tinkerstoolkit.motd.update": "§cBlood on the Clocktower §8%1$s§r\n§r§a%2$s %3$d - %4$d/%5$d players alive§r",
-    "tinkerstookkit.motd.reset": "§cBlood on the Clocktower §8%1$s§r\n§aIn between games!§r",
+    "tinkerstoolkit.motd.update": "§cBlood on the Clocktower §8v%1$s§r\n§r§a%2$s %3$d - %4$d/%5$d players alive§r", //Currently unused
+    "tinkerstookkit.motd.reset": "§cBlood on the Clocktower §8v%1$s§r\n§aIn between games!§r", //Currently unused
     // WHISPER
     "clocktower.command.msg": "%1$s → %2$s : %3$s",
     "clocktower.command.msg.you": "You",
