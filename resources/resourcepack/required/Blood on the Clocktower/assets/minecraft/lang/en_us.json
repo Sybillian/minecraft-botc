@@ -174,7 +174,6 @@
     "clocktower.error.game_active": "This command cannot be run during a game.",
     "clocktower.error.too_many_seats": "There cannot be more than 20 seats in a game.",
     "clocktower.error.whisper_not_neighbor": "During a game, you can only whisper to your neighbors or the Storyteller.",
-    "clocktower.error.whisper_self": "You can't whisper to yourself!",
     "clocktower.error.whisper_spectator": "Spectators can't whisper to players in the game.",
     "clocktower.error.whisper_wrong_phase": "You cannot whisper during the private chats phase.",
     //
@@ -215,10 +214,17 @@
     // RANDOM STRINGS
     //
     "clocktower.command.spectator": "/spectator",
-    "clocktower.command.msg": "%s §7→ %s§7: %s",
+    "clocktower.boom": "BOOM!!!",
+    //
+    // COMMANDS
+    //
+    // MOTD
+    "tinkerstoolkit.motd.update": "§cBlood on the Clocktower §8%1$s§r\n§r§a%2$s %3$d - %4$d/%5$d players alive§r",
+    "tinkerstookkit.motd.reset": "§cBlood on the Clocktower §8%1$s§r\n§aIn between games!§r",
+    // WHISPER
+    "clocktower.command.msg": "%1$s → %2$s : %3$s",
     "clocktower.command.msg.you": "You",
     "clocktower.command.msg.st_visible": "This message is visible to you, the recipient, and the Storyteller.",
-    "clocktower.boom": "BOOM!!!",
     //
     // ROLE NAMES
     //
