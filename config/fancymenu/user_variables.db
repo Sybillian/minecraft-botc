@@ -50,7 +50,7 @@ variable {
 
 variable {
   name = current_day
-  value = 0
+  value = 3
   reset_on_launch = false
 }
 
@@ -566,7 +566,7 @@ variable {
 
 variable {
   name = script_town
-  value = 6
+  value = 13
   reset_on_launch = false
 }
 
@@ -2985,7 +2985,7 @@ variable {
 
 variable {
   name = editing_player
-  value = 2
+  value = 1
   reset_on_launch = false
 }
 
