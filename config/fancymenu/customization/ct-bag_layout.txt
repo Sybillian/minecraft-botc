@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-bag
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797288447562
+  last_edited_time = 1797331314887
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:a435a19c-c193-4bf8-bbf9-002c0c5dabaf-1797321878756] = [groups:][instances:]
+  [loading_requirement_container_meta:3590b9d6-bc7f-4c38-b7fd-411e0598946b-1797331315356] = [groups:][instances:]
 }
 
 customization {
@@ -5125,7 +5125,6 @@ element {
   [executable_block:0172d917-946e-49f4-96c0-3639f93a0ada-1777264228234][type:generic] = [executables:0b6d5b15-1c50-4f47-ab5e-14fbe4a30d62-1777265964815;]
   backgroundnormal = [source:location]ct:textures/role/{"placeholder":"switch_case","values":{"value":"{"placeholder":"getvariable","values":{"name":"bag_{"placeholder":"nbt_data_get_server","values":{"source_type":"storage","storage_id":"ct:script","nbt_path":"script.townsfolk[4].id"}}"}}","cases":"0:faded/{"placeholder":"nbt_data_get_server","values":{"source_type":"storage","storage_id":"ct:script","nbt_path":"script.townsfolk[4].id"}},1:{"placeholder":"nbt_data_get_server","values":{"source_type":"storage","storage_id":"ct:script","nbt_path":"script.townsfolk[4].id"}}","default":"{"placeholder":"nbt_data_get_server","values":{"source_type":"storage","storage_id":"ct:script","nbt_path":"script.townsfolk[4].id"}}"}}.png
   backgroundhovered = [source:location]ct:textures/role/{"placeholder":"switch_case","values":{"value":"{"placeholder":"getvariable","values":{"name":"bag_{"placeholder":"nbt_data_get_server","values":{"source_type":"storage","storage_id":"ct:script","nbt_path":"script.townsfolk[4].id"}}"}}","cases":"0:faded/{"placeholder":"nbt_data_get_server","values":{"source_type":"storage","storage_id":"ct:script","nbt_path":"script.townsfolk[4].id"}},1:{"placeholder":"nbt_data_get_server","values":{"source_type":"storage","storage_id":"ct:script","nbt_path":"script.townsfolk[4].id"}}","default":"{"placeholder":"nbt_data_get_server","values":{"source_type":"storage","storage_id":"ct:script","nbt_path":"script.townsfolk[4].id"}}"}}.png
-  iconnormal = [source:location]ct:textures/item/x2.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
