@@ -26,6 +26,17 @@ custom_gui {
 }
 
 custom_gui {
+  identifier = ct-grim_reveal
+  title = 
+  allow_esc = true
+  transparent_world_background = true
+  transparent_world_background_overlay = true
+  pause_game = false
+  popup_mode = false
+  popup_mode_background_overlay = true
+}
+
+custom_gui {
   identifier = ct-confirm_reset
   title = 
   allow_esc = true

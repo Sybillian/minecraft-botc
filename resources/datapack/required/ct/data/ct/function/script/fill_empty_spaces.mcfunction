@@ -2,95 +2,14 @@
 # on the server side that doesn't exist, it throws constant errors and gets
 # exponentially laggier until the game eventually crashes.
 
+# This is a deeply temporary solution
+
 scoreboard players set script_format game_data 0
 
-execute unless data storage ct:script script.townsfolk[0] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[1] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[2] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[3] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[4] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[5] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[6] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[7] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[8] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[9] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[10] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[11] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[12] run data modify storage ct:script script.townsfolk append value {id:none}
-execute if data storage ct:script script.townsfolk[13] run scoreboard players set script_format game_data 1
-execute unless data storage ct:script script.townsfolk[13] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[14] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[15] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[16] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[17] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[18] run data modify storage ct:script script.townsfolk append value {id:none}
-execute unless data storage ct:script script.townsfolk[19] run data modify storage ct:script script.townsfolk append value {id:none}
-
-execute unless data storage ct:script script.outsiders[0] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[1] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[2] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[3] run data modify storage ct:script script.outsiders append value {id:none}
-execute if data storage ct:script script.outsiders[4] run scoreboard players set script_format game_data 1
-execute unless data storage ct:script script.outsiders[4] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[5] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[6] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[7] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[8] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[9] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[10] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[11] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[12] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[13] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[14] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[15] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[16] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[17] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[18] run data modify storage ct:script script.outsiders append value {id:none}
-execute unless data storage ct:script script.outsiders[19] run data modify storage ct:script script.outsiders append value {id:none}
-
-execute unless data storage ct:script script.minions[0] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[1] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[2] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[3] run data modify storage ct:script script.minions append value {id:none}
-execute if data storage ct:script script.minions[4] run scoreboard players set script_format game_data 1
-execute unless data storage ct:script script.minions[4] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[5] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[6] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[7] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[8] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[9] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[10] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[11] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[12] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[13] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[14] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[15] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[16] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[17] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[18] run data modify storage ct:script script.minions append value {id:none}
-execute unless data storage ct:script script.minions[19] run data modify storage ct:script script.minions append value {id:none}
-
-execute unless data storage ct:script script.demons[0] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[1] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[2] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[3] run data modify storage ct:script script.demons append value {id:none}
-execute if data storage ct:script script.demons[4] run scoreboard players set script_format game_data 1
-execute unless data storage ct:script script.demons[4] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[5] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[6] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[7] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[8] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[9] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[10] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[11] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[12] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[13] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[14] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[15] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[16] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[17] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[18] run data modify storage ct:script script.demons append value {id:none}
-execute unless data storage ct:script script.demons[19] run data modify storage ct:script script.demons append value {id:none}
+function ct:script/fill/town
+function ct:script/fill/outsiders
+function ct:script/fill/minions
+function ct:script/fill/demons
 
 execute unless data storage ct:script script.npcs[0] run data modify storage ct:script script.npcs append value {id:none}
 execute unless data storage ct:script script.npcs[1] run data modify storage ct:script script.npcs append value {id:none}

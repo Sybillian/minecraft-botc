@@ -16,8 +16,8 @@ tellraw @s[tag=!storyteller,tag=!spectator,scores={reveal_cd=1}] [{"translate":"
 execute as @a at @s run function ct:loop/player/night
 function ct:util/timer/end
 
-execute as @a[tag=!storyteller,tag=!spectator,tag=!getting_visited,scores={vc=1..15}] at @s if score @e[tag=storyteller,limit=1,sort=nearest] vc = @s vc run function ct:util/toast/wake
-execute as @a[tag=!storyteller,tag=!spectator,tag=getting_visited] unless score @e[tag=storyteller,limit=1,sort=nearest] vc = @s vc run function ct:util/toast/clear
+execute as @a[tag=!storyteller,tag=!spectator,tag=!getting_visited,scores={vc=1..15}] at @s if score @e[tag=storyteller,gamemode=!spectator,limit=1,sort=nearest] vc = @s vc run function ct:util/toast/wake
+execute as @a[tag=!storyteller,tag=!spectator,tag=getting_visited] unless score @e[tag=storyteller,gamemode=!spectator,limit=1,sort=nearest] vc = @s vc run function ct:util/toast/clear
 
 ## Window/Door Particles
 # Red

@@ -12,7 +12,7 @@
 - `/whisper` command changes, all courtesy of Jvkeh:
     - The `/whisper` command can now be run with `/w`.
     - When typing the command, only players you can actually whisper to are suggested.
-    - Whispers sent to you have the sender & recipient in yellow to stick out a bit better in chat.
+    - Whispers sent by the Storyteller have the sender & recipient in yellow to stick out a bit better in chat.
     - If you click a received whisper, it will automatically suggest a reply to the sender.
 
 ### Many menus have been totally redone, in some cases with new functionality:
@@ -34,6 +34,9 @@
 - The Script
     - Non-NPC characters now live in a scrollable list, which resizes based on how many of each character type there are. No more awkward Phobos layout!
     - Oddly-sized scripts can now be loaded and display correctly.
+- The Bag
+    - Characters are now centered within their list.
+    - Now supports any number of characters.
 - Voting HUD
     - Now uses a custom screen instead of a vanilla bossbar.
     - Shows a checkmark or an X below the faces of players.
@@ -48,6 +51,7 @@
 
 ## Fixed bugs
 - #137: Pronouns display particularly small
+- #167: Player & Character names cut off at top
 - #183: /whisper does not send when the message has quotation marks (thanks @Jvkeh!)
 - #206: Innkeeper missing from night order
 - #208: Boomdandy pointing doesn't get shown properly for seats 13-15

@@ -50,7 +50,7 @@ variable {
 
 variable {
   name = current_day
-  value = 3
+  value = 0
   reset_on_launch = false
 }
 
@@ -537,6 +537,12 @@ variable {
 variable {
   name = p10_r3_text
   value = none
+  reset_on_launch = false
+}
+
+variable {
+  name = script_demons
+  value = 4
   reset_on_launch = false
 }
 
@@ -1136,6 +1142,12 @@ variable {
 }
 
 variable {
+  name = script_townsfolk
+  value = 30
+  reset_on_launch = false
+}
+
+variable {
   name = p1_r5_text
   value = none
   reset_on_launch = false
@@ -1245,7 +1257,7 @@ variable {
 
 variable {
   name = day_start
-  value = 18:55
+  value = 12:37
   reset_on_launch = false
 }
 
@@ -1778,6 +1790,12 @@ variable {
 }
 
 variable {
+  name = script_minions
+  value = 4
+  reset_on_launch = false
+}
+
+variable {
   name = bag_golem
   value = 0
   reset_on_launch = false
@@ -2014,6 +2032,12 @@ variable {
 variable {
   name = magician
   value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = p1_revealed
+  value = true
   reset_on_launch = false
 }
 
@@ -2373,7 +2397,7 @@ variable {
 
 variable {
   name = script_json
-  value = [{"id":"_meta","name":"Laissez un Faire","author":"Steven Medway"},"balloonist","savant","artist","fisherman","cannibal","amnesiac","lunatic","mutant","widow","goblin","leviathan"]
+  value = [{"id":"_meta","author":"","name":"Whalebuffet"},"acrobat","alchemist","alsaahir","amnesiac","artist","balloonist","banshee","bountyhunter","cannibal","chambermaid","chef","choirboy","clockmaker","courtier","cultleader","dreamer","empath","exorcist","farmer","fisherman","flowergirl","fool","fortuneteller","gambler","general","gossip","grandmother","highpriestess","huntsman","innkeeper","investigator","juggler","king","knight","librarian","lycanthrope","magician","mathematician","mayor","minstrel","monk","nightwatchman","noble","oracle","pacifist","philosopher","pixie","poppygrower","preacher","professor","ravenkeeper","sage","sailor","savant","seamstress","shugenja","slayer","snakecharmer","soldier","steward","tealady","towncrier","undertaker","villageidiot","virgin","washerwoman","barber","butler","damsel","drunk","golem","goon","hatter","heretic","klutz","lunatic","moonchild","mutant","ogre","plaguedoctor","politician","puzzlemaster","recluse","saint","snitch","sweetheart","tinker","zealot","assassin","baron","boffin","boomdandy","cerenovus","devilsadvocate","eviltwin","fearmonger","goblin","godfather","harpy","marionette","mastermind","mezepheles","organgrinder","poisoner","psychopath","scarletwoman","spy","summoner","vizier","widow","witch","wizard","xaan","alhadikhia","fanggu","imp","kazali","legion","leviathan","lilmonsta","lleech","lordoftyphon","nodashii","ojo","po","pukka","riot","shabaloth","vigormortis","vortox","yaggababble","zombuul","bureaucrat","thief","sentinel"]
   reset_on_launch = false
 }
 
@@ -3028,6 +3052,12 @@ variable {
 variable {
   name = king
   value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = script_outsiders
+  value = 4
   reset_on_launch = false
 }
 
