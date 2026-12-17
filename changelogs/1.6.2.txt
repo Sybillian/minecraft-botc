@@ -1,5 +1,8 @@
 # BotC v1.6.2 - XX XX, 2027
 
+> [!IMPORTANT]
+> This is the last update in which the modpack will be called "Blood on the Clocktower." It will be rebranded as "Grim Keeper" from now on to avoid running afoul of TPI's increasingly draconian treatment of fan works.
+
 ## Changes and features
 - Updated to Minecraft 26.3
 - Added a new, slightly more gothic-themed logo.
@@ -7,6 +10,7 @@
 - Added cushions to all the seats around the map.
 - Storytellers can now fly regardless of gamemode, so are not generally put in Creative mode anymore. (thanks @Jvkeh!)
 - Added a hotkey to toggle between Spectator and Adventure mode as the Storyteller.
+- Holding Left Shift when pressing Advance Phase will now instead regress the day phase.
 - Added new permanent pronoun handling. Your pronouns will now automatically carry over from server to server (but may very well get cleared in modpack updates) and can be seen from much futher away.
 - The Request Storyteller Chat button is now hidden for Storytellers and players in spectator mode.
 - `/whisper` command changes, all courtesy of Jvkeh:
@@ -47,6 +51,8 @@
 > Some of these screens still have planned changes, as do some screens that haven't yet been changed. If you have suggestions, ideas, or feedback, please join the Discord and let me know!
 
 ## Technical Changes
+- Added the performance mod Ixeris.
+- The bespoke mod Tinker's Toolkit by Jvkeh is now used for whispers, MOTD, and a couple other things.
 - There is no longer a seperation "player grimoire" and "storyteller grimoire" menu.
 
 ## Fixed bugs

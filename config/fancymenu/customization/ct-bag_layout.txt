@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-bag
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797331314887
+  last_edited_time = 1797500567586
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:3590b9d6-bc7f-4c38-b7fd-411e0598946b-1797331315356] = [groups:][instances:]
+  [loading_requirement_container_meta:27c1203d-410a-4657-aeee-746d702e348b-1797500538251] = [groups:][instances:]
 }
 
 customization {
@@ -574,7 +574,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -231
+  x = -241
   y = -91
   width = 123
   height = 116
@@ -841,7 +841,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -1109,7 +1109,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -1377,7 +1377,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -1645,7 +1645,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -1913,7 +1913,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -2181,7 +2181,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -2449,7 +2449,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -2717,7 +2717,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -2985,7 +2985,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -3253,7 +3253,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 56
@@ -3521,7 +3521,7 @@ element {
   auto_sizing_base_gui_scale = 3
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -220
+  x = -230
   y = 32
   width = 101
   height = 53
@@ -3801,7 +3801,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -231
+  x = -241
   y = 80
   width = 123
   height = 19
@@ -3892,7 +3892,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 108
+  x = 117
   y = 98
   width = 123
   height = 18
@@ -4050,7 +4050,7 @@ element {
   auto_sizing_base_gui_scale = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 108
+  x = 117
   y = 38
   width = 123
   height = 60
@@ -4326,10 +4326,10 @@ element {
   auto_sizing_base_gui_scale = 3
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -99
-  y = -131
+  x = -93
+  y = -133
   width = 186
-  height = 291
+  height = 293
   stay_on_screen = true
   element_loading_requirement_container_identifier = dc26e554-b7a4-48b8-852c-5a1fc3b2adf9-1797287884715
   [loading_requirement_container_meta:dc26e554-b7a4-48b8-852c-5a1fc3b2adf9-1797287884715] = [groups:][instances:]
@@ -4394,7 +4394,7 @@ element {
   scroll_bar_background_nine_slice_border_y = 2
   background = true
   background_padding = 6
-  background_behind_scroll_bars = true
+  background_behind_scroll_bars = false
   background_nine_slice = true
   background_nine_slice_border_x = 2
   background_nine_slice_border_y = 2
