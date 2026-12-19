@@ -31,6 +31,12 @@
     "block.clocktower.banner.gray.white": "Gray Banner Modifier",
     "block.clocktower.banner.black.white": "Black Banner Modifier",
     //
+    // WORLD
+    //
+    "clocktower.world.not_the_end": "Death is not the end.",
+    "clocktower.world.grimoire": "The Grimoire",
+    "clocktower.world.homes": "Homes",
+    //
     // MENU
     //
     "soundCategory.voice": "Clocktower Sounds",
@@ -106,6 +112,9 @@
     "clocktower.button.reset_game.label_alt": "Are you sure??",
     "clocktower.button.reset_game.hint": "This will end the game.\nThis CANNOT be reversed.",
     "clocktower.button.close_menu.label": "Close menu",
+    "clocktower.grimoire.living_players": "Living Players",
+    "clocktower.grimoire.vote_tokens": "Vote Tokens",
+    "clocktower.grimoire.current_day": "Current Day",
     // Grimoire Toggle Menu Buttons
     "clocktower.button.organgrinder.label": "§c§lToggle Organ Grinder ability§r",
     "clocktower.button.organgrinder.hint": "When active, players will be unable to see who is and is not voting.\nCurrently: ",
@@ -132,6 +141,13 @@
     "clocktower.ui.first_night_order": "First Night",
     "clocktower.ui.other_nights_order": "Other Nights",
     "clocktower.itemGroup.custom": "Clocktower Items",
+    // Bag
+    "clocktower.bag.reminders": "REMINDERS:\n\nDrunks, Lunatics, and Marionettes should never be put directly into the bag.\n\nSome roles affect the below counts during setup.",
+    "clocktower.bag.setup_modifier": "⚠ You have selected a character that modifies setup! You will need to account for this yourself.",
+    "clocktower.bag.change_script": "Change Script",
+    "clocktower.bag.use_bag": "Use this Bag",
+    "clocktower.bag.player_count": "Player Count",
+    "clocktower.bag.player_count.desc": "If you had a bag set up previously, clicking this will wipe it.",
     // Items
     "clocktower.item.skull.name": "Notebook [Right Click]",
     "clocktower.item.skull.lore": "whatever lore",

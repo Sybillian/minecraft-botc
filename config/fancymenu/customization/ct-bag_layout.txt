@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-bag
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797662945462
+  last_edited_time = 1797676595586
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:bc9b7d6b-2152-416e-9608-584a567242ba-1797662836612] = [groups:][instances:]
+  [loading_requirement_container_meta:9b197b5c-643f-4529-98df-64163387b7e3-1797676539976] = [groups:][instances:]
 }
 
 customization {
@@ -558,7 +558,7 @@ layout_action_executable_blocks {
 
 element {
   interactable = false
-  source = REMINDERS:%n%%n%Drunks, Lunatics, and Marionettes should never be put directly into the bag.%n%%n%Some roles affect the below counts during setup.
+  source = ^^^%n%{"placeholder":"local","values":{"key":"clocktower.bag.reminders"}}%n%^^^
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true
@@ -3774,7 +3774,7 @@ element {
 element {
   slider_type = integer_range
   pre_selected_value = {"placeholder":"getvariable","values":{"name":"player_count"}}
-  slider_label = Player Count: $$value
+  slider_label = {"placeholder":"local","values":{"key":"clocktower.bag.player_count"}}: $$value
   slider_list_value_0 = some_value
   slider_list_value_1 = another_value
   slider_list_value_2 = third_value
@@ -3865,8 +3865,8 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  description = If you had a bag set up previously, clicking this will wipe it.
-  label = Use this Bag
+  description = {"placeholder":"local","values":{"key":"clocktower.bag.player_count.desc"}}
+  label = {"placeholder":"local","values":{"key":"clocktower.bag.use_bag"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 08629023-c8bf-4217-981e-2657fce77609-1751841379540
   [loading_requirement_container_meta:08629023-c8bf-4217-981e-2657fce77609-1751841379540] = [groups:][instances:]
@@ -3953,7 +3953,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  label = Change Script
+  label = {"placeholder":"local","values":{"key":"clocktower.bag.change_script"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = d1dcdd77-7043-4c0a-bf5a-098d46880232-1751849525477
   [loading_requirement_container_meta:d1dcdd77-7043-4c0a-bf5a-098d46880232-1751849525477] = [groups:][instances:]
@@ -4034,7 +4034,7 @@ element {
 
 element {
   interactable = false
-  source = ^^^%n%⚠ You have selected a character that modifies setup! You will need to account for this yourself.%n%^^^
+  source = ^^^%n%{"placeholder":"local","values":{"key":"clocktower.bag.setup_modifier"}}%n%^^^
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true
@@ -4403,7 +4403,7 @@ element {
 
 element {
   interactable = true
-  source = ^^^%n%Townsfolk%n%^^^
+  source = ^^^%n%{"placeholder":"local","values":{"key":"clocktower.header.town"}}%n%^^^
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true
@@ -6201,7 +6201,7 @@ element {
 
 element {
   interactable = true
-  source = ^^^%n%Outsiders%n%^^^
+  source = ^^^%n%{"placeholder":"local","values":{"key":"clocktower.header.outsiders"}}%n%^^^
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true
@@ -7279,7 +7279,7 @@ element {
 
 element {
   interactable = true
-  source = ^^^%n%Minions%n%^^^
+  source = ^^^%n%{"placeholder":"local","values":{"key":"clocktower.header.minions"}}%n%^^^
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true
@@ -8357,7 +8357,7 @@ element {
 
 element {
   interactable = true
-  source = ^^^%n%Demons%n%^^^
+  source = ^^^%n%{"placeholder":"local","values":{"key":"clocktower.header.demons"}}%n%^^^
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true

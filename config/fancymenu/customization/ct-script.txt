@@ -3,14 +3,25 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-script
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797660231730
+  last_edited_time = 1797676045522
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:c819a3f1-eaff-4bfb-80d9-3de7ae2fe4de-1797660221250] = [groups:][instances:]
+  [loading_requirement_container_meta:cbed26ea-4e63-4b7c-a350-d088a299b1f4-1797675952258] = [groups:][instances:]
+}
+
+customization {
+  action = setscale
+  scale = 4.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
 }
 
 menu_background {
@@ -71351,8 +71362,9 @@ element {
 
 element {
   interactable = true
-  source = TOWNSFOLK
+  source = {"placeholder":"local","values":{"key":"clocktower.header.town"}}
   source_mode = direct
+  case_mode = upper
   auto_line_wrapping = true
   remove_html_breaks = true
   element_type = text_v2
@@ -71362,9 +71374,9 @@ element {
   fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1080
-  auto_sizing_base_gui_scale = 4
+  auto_sizing_base_screen_width = 1479
+  auto_sizing_base_screen_height = 810
+  auto_sizing_base_gui_scale = 3
   sticky_anchor = false
   anchor_point = top-left
   parent_container = 6e3f79df-1916-410d-aeb8-3293bd0b694c-1797328320825
@@ -71619,8 +71631,9 @@ element {
 
 element {
   interactable = true
-  source = OUTSIDERS
+  source = {"placeholder":"local","values":{"key":"clocktower.header.outsiders"}}
   source_mode = direct
+  case_mode = upper
   auto_line_wrapping = true
   remove_html_breaks = true
   element_type = text_v2
@@ -71630,9 +71643,9 @@ element {
   fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1080
-  auto_sizing_base_gui_scale = 4
+  auto_sizing_base_screen_width = 1479
+  auto_sizing_base_screen_height = 810
+  auto_sizing_base_gui_scale = 3
   sticky_anchor = false
   anchor_point = top-left
   parent_container = 6e3f79df-1916-410d-aeb8-3293bd0b694c-1797328320825
@@ -71887,8 +71900,9 @@ element {
 
 element {
   interactable = true
-  source = MINIONS
+  source = {"placeholder":"local","values":{"key":"clocktower.header.minions"}}
   source_mode = direct
+  case_mode = upper
   auto_line_wrapping = true
   remove_html_breaks = true
   element_type = text_v2
@@ -71898,9 +71912,9 @@ element {
   fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1080
-  auto_sizing_base_gui_scale = 4
+  auto_sizing_base_screen_width = 1479
+  auto_sizing_base_screen_height = 810
+  auto_sizing_base_gui_scale = 3
   sticky_anchor = false
   anchor_point = element
   anchor_point_element = 689dcd1e-84c3-400f-b51a-16a6c53e6ecb-1797328253353
@@ -72156,8 +72170,9 @@ element {
 
 element {
   interactable = true
-  source = DEMONS
+  source = {"placeholder":"local","values":{"key":"clocktower.header.demons"}}
   source_mode = direct
+  case_mode = upper
   auto_line_wrapping = true
   remove_html_breaks = true
   element_type = text_v2
@@ -72167,9 +72182,9 @@ element {
   fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1080
-  auto_sizing_base_gui_scale = 4
+  auto_sizing_base_screen_width = 1479
+  auto_sizing_base_screen_height = 810
+  auto_sizing_base_gui_scale = 3
   sticky_anchor = false
   anchor_point = element
   anchor_point_element = 573e26b6-acd0-45b7-8644-9f57d71393be-1797328229287

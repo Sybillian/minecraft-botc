@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-grimoire
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797664130996
+  last_edited_time = 1797676217524
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:0aa1e374-04f2-4b3f-b572-fa08456c4918-1797664088649] = [groups:][instances:]
+  [loading_requirement_container_meta:02382458-dd9a-4d46-af04-377ba084a22d-1797676115967] = [groups:][instances:]
 }
 
 customization {
@@ -3384,7 +3384,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = true
-  description = Living Players
+  description = {"placeholder":"local","values":{"key":"clocktower.grimoire.living_players"}}
   label = {"placeholder":"getvariable","values":{"name":"alive_players"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 30313c42-34f1-497b-bbc7-021ed174d368-1751836324804
@@ -3474,7 +3474,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = true
-  description = Vote Tokens
+  description = {"placeholder":"local","values":{"key":"clocktower.grimoire.vote_tokens"}}
   label = {"placeholder":"getvariable","values":{"name":"ghost_votes"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 30313c42-34f1-497b-bbc7-021ed174d368-1751836324804
@@ -3570,7 +3570,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = true
-  description = Current Day
+  description = {"placeholder":"local","values":{"key":"clocktower.grimoire.current_day"}}
   label = {"placeholder":"getvariable","values":{"name":"current_day"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 30313c42-34f1-497b-bbc7-021ed174d368-1751836324804
