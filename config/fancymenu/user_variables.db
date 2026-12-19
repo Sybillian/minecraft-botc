@@ -3009,7 +3009,7 @@ variable {
 
 variable {
   name = editing_player
-  value = 15
+  value = 1
   reset_on_launch = false
 }
 

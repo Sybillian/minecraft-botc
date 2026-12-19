@@ -52,6 +52,7 @@
     "clocktower.ui.view_changelog": "Click here to view the latest Changelog!",
     "clocktower.ui.update_available": "Update available!",
     "clocktower.ui.botc": "BotC",
+    "clocktower.ui.tcc": "The Crimson Clocktower",
     // Options Menu
     "clocktower.button.botc_options.label": "Clocktower Options",
     "clocktower.button.mc_options.label": "Minecraft Options",
@@ -64,6 +65,24 @@
     "clocktower.credits.playtest_icons": "Playtest Icons",
     "clocktower.credits.loading_tips": "Loading Screen Tips",
     "clocktower.credits.botc": "Blood on the Clocktower",
+    // HUD
+    "clocktower.ui.hud.start_game": "Start Night 1",
+    "clocktower.ui.hud.start_game.desc": "This will set the time to night and give players a random color and role.",
+    "clocktower.ui.hud.advance_phase": "Advance Phase",
+    "clocktower.ui.hud.regress_phase": "Regress Phase",
+    "clocktower.ui.hud.advance_phase.desc": "Hold Left Shift to regress the phase instead.",
+    "clocktower.ui.hud.timer": "Timer",
+    "clocktower.ui.hud.quick_actions": "Quick Actions",
+    "clocktower.ui.hud.quick_actions.desc": "This can also be bound to a hotkey (R by default).",
+    "clocktower.ui.hud.request_st.desc": "Click to request a chat\nwith the Storyteller.",
+    // Quick Actions
+    "clocktower.ui.quick_actions.teleport": "Teleport...",
+    "clocktower.ui.quick_actions.teleport_to_house": "TP to House...",
+    "clocktower.ui.quick_actions.special": "Special Abilities...",
+    "clocktower.ui.quick_actions.announce": "Announce...",
+    "clocktower.ui.quick_actions.execute": "Execute",
+    "clocktower.ui.quick_actions.nominate": "Nominate",
+    "clocktower.ui.quick_actions.visible": "Visible",
     // Controls
     "key.category.tinkerstoolkit.storyteller": "§c§l§nClocktower - Storyteller§r",
     "key.category.tinkerstoolkit.player": "§c§l§nClocktower - Player§r",

@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = chat_screen
   render_custom_elements_behind_vanilla = true
-  last_edited_time = 1797157240162
+  last_edited_time = 1797662394397
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:aee198eb-74fa-47fe-b65e-4b5690a995e1-1797156858679] = [groups:][instances:]
+  [loading_requirement_container_meta:0f54887c-2813-4d88-95d3-0e5ac5d79f2d-1797662359154] = [groups:][instances:]
 }
 
 menu_background {
@@ -551,8 +551,8 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  description = This will set the time to%n%night and give players%n%a random color and role.
-  label = Start Night 1
+  description = {"placeholder":"local","values":{"key":"clocktower.ui.hud.start_game.desc"}}
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.hud.start_game"}}
   navigatable = false
   widget_active_state_requirement_container_identifier = 59bc1d6d-d710-494b-b571-199be4c0f903-1751840904845
   [loading_requirement_container_meta:59bc1d6d-d710-494b-b571-199be4c0f903-1751840904845] = [groups:][instances:]
@@ -640,7 +640,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  label = Timer
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.hud.timer"}}
   navigatable = false
   widget_active_state_requirement_container_identifier = 59bc1d6d-d710-494b-b571-199be4c0f903-1751840904845
   [loading_requirement_container_meta:59bc1d6d-d710-494b-b571-199be4c0f903-1751840904845] = [groups:][instances:]
@@ -662,13 +662,13 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1084
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 4
   sticky_anchor = false
   anchor_point = bottom-centered
-  x = 191
+  x = 147
   y = -66
-  width = 46
+  width = 90
   height = 14
   stay_on_screen = true
   element_loading_requirement_container_identifier = 8ae3f825-f81e-495d-bdbc-5466efa4eee9-1754965661135
@@ -738,7 +738,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  description = Click to request a chat%n%with the Storyteller.
+  description = {"placeholder":"local","values":{"key":"clocktower.ui.hud.request_st.desc"}}
   label = 
   navigatable = false
   widget_active_state_requirement_container_identifier = 6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935
@@ -834,8 +834,8 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  description = Hold Left Shift to regress the phase instead.
-  label = Advance Phase
+  description = {"placeholder":"local","values":{"key":"clocktower.ui.hud.advance_phase.desc"}}
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.hud.advance_phase"}}
   navigatable = false
   widget_active_state_requirement_container_identifier = 59bc1d6d-d710-494b-b571-199be4c0f903-1751840904845
   [loading_requirement_container_meta:59bc1d6d-d710-494b-b571-199be4c0f903-1751840904845] = [groups:][instances:]
@@ -857,7 +857,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1084
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 4
   sticky_anchor = false
   anchor_point = bottom-centered
@@ -922,8 +922,8 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  description = This can also be bound to a hotkey (R by default).
-  label = Quick Actions
+  description = {"placeholder":"local","values":{"key":"clocktower.ui.hud.quick_actions.desc"}}
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.hud.quick_actions"}}
   navigatable = false
   widget_active_state_requirement_container_identifier = 59bc1d6d-d710-494b-b571-199be4c0f903-1751840904845
   [loading_requirement_container_meta:59bc1d6d-d710-494b-b571-199be4c0f903-1751840904845] = [groups:][instances:]
@@ -945,14 +945,14 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1084
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 4
   sticky_anchor = false
   anchor_point = element
   anchor_point_element = 2b2cc085-77bf-4286-af55-f7c7297b3ddc-1754439563935
-  x = -37
+  x = -49
   y = -15
-  width = 78
+  width = 90
   height = 14
   stay_on_screen = true
   element_loading_requirement_container_identifier = 0876d837-2a76-4d00-84d1-aaff54f7986a-1754965661135

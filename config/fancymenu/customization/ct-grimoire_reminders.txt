@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-grimoire
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797448078342
+  last_edited_time = 1797662776697
   is_enabled = false
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 100
-  [loading_requirement_container_meta:70798fd1-9c82-4138-94f0-37c18103ed4f-1797499775320] = [groups:][instances:]
+  [loading_requirement_container_meta:48af31dc-4290-405a-9380-c2fb4f5276ae-1797664408830] = [groups:][instances:]
 }
 
 customization {

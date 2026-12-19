@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = ct-quick_actions
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797650261023
+  last_edited_time = 1797661871789
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:d568ab77-2cef-410c-b604-372ee1634280-1797650221851] = [groups:][instances:]
+  [loading_requirement_container_meta:e1f15009-8e76-4eab-bf57-d6f2f1efde38-1797661671472] = [groups:][instances:]
 }
 
 menu_background {
@@ -561,7 +561,7 @@ element {
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   description = Click to toggle whether you are visible.
-  label = Visible: {"placeholder":"getvariable","values":{"name":"visible"}}
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.quick_actions.visible"}}: {"placeholder":"getvariable","values":{"name":"visible"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935
   [loading_requirement_container_meta:6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935] = [groups:][instances:]
@@ -655,7 +655,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  label = Teleport...
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.quick_actions.teleport"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935
   [loading_requirement_container_meta:6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935] = [groups:][instances:]
@@ -1016,7 +1016,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  label = Execute
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.quick_actions.execute"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935
   [loading_requirement_container_meta:6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935] = [groups:][instances:]
@@ -1110,7 +1110,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  label = TP to House
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.quick_actions.teleport_to_house"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935
   [loading_requirement_container_meta:6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935] = [groups:][instances:]
@@ -1302,7 +1302,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  label = Special abilities...
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.quick_actions.special"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935
   [loading_requirement_container_meta:6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935] = [groups:][instances:]
@@ -4142,7 +4142,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  label = Announce...
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.quick_actions.announce"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935
   [loading_requirement_container_meta:6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935] = [groups:][instances:]
@@ -4685,7 +4685,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  label = Nominate
+  label = {"placeholder":"local","values":{"key":"clocktower.ui.quick_actions.nominate"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935
   [loading_requirement_container_meta:6db33429-1dea-4c3b-9223-a9c044f359c9-1754439563935] = [groups:][instances:]
