@@ -464,7 +464,7 @@ variable {
 
 variable {
   name = quickaction
-  value = banshee
+  value = none
   reset_on_launch = false
 }
 
@@ -1743,7 +1743,7 @@ variable {
 
 variable {
   name = gamemode
-  value = Creative
+  value = Adventure
   reset_on_launch = false
 }
 
@@ -3046,6 +3046,12 @@ variable {
 variable {
   name = day_seconds
   value = 30
+  reset_on_launch = false
+}
+
+variable {
+  name = visible
+  value = Yes
   reset_on_launch = false
 }
 

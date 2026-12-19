@@ -8,7 +8,7 @@
 - Added a new, slightly more gothic-themed logo.
 - Added a pop-up and sound for when the Storyteller visits you during the night phase. This appears automatically when a Storyteller is in your house and not in Spectator mode and you are in the Night Chat.
 - Added cushions to all the seats around the map.
-- Storytellers can now fly regardless of gamemode, so are not generally put in Creative mode anymore. (thanks @Jvkeh!)
+- Storytellers can now fly regardless of gamemode, so are not generally put in Creative mode anymore. You can still go into Creative manually. (thanks @Jvkeh!)
 - Added a hotkey to toggle between Spectator and Adventure mode as the Storyteller.
 - Holding Left Shift when pressing Advance Phase will now instead regress the day phase.
 - Added new permanent pronoun handling. Your pronouns will now automatically carry over from server to server (but may very well get cleared in modpack updates) and can be seen from much futher away.

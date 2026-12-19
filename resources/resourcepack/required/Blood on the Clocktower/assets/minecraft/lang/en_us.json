@@ -42,6 +42,7 @@
     "clocktower.header.jinxes": "Jinxes",
     "clocktower.header.fabled": "Fabled",
     "clocktower.header.travellers": "Travellers",
+    "clocktower.ui.back_to_main_menu": "Back to Main Menu",
     // Main Menu
     "clocktower.ui.holiday.christmas": "Merry Christmas!",
     "clocktower.ui.holiday.pride": "Happy Pride Month!",
@@ -53,9 +54,16 @@
     "clocktower.ui.botc": "BotC",
     // Options Menu
     "clocktower.button.botc_options.label": "Clocktower Options",
-    "clocktower.button.botc_options.hint": "Edit BotC game settings.",
-    "clocktower.button.botc_options.hint_alt": "This menu is only accessible while in a world.",
+    "clocktower.button.mc_options.label": "Minecraft Options",
     "clocktower.button.credits.label": "Credits",
+    "clocktower.button.mods.label": "Mods",
+    // Credits
+    "clocktower.credits.modpack_creator": "Modpack Creator",
+    "clocktower.credits.code_contributions": "Code Contributions",
+    "clocktower.credits.pixel_art_icons": "Pixel Art Icons",
+    "clocktower.credits.playtest_icons": "Playtest Icons",
+    "clocktower.credits.loading_tips": "Loading Screen Tips",
+    "clocktower.credits.botc": "Blood on the Clocktower",
     // Controls
     "key.category.tinkerstoolkit.storyteller": "§c§l§nClocktower - Storyteller§r",
     "key.category.tinkerstoolkit.player": "§c§l§nClocktower - Player§r",
