@@ -199,13 +199,14 @@
     "clocktower.hint_12.header": "Each character can only be in the game once.",
     "clocktower.hint_12.body": "Different characters have incentive to lie about themselves to trick the Evil Team. Although three people may be claiming Ravenkeeper, there cannot be more than one.",
     //
-    // PREFIXES
+    // PREFIXES AND SUFFIXES
     //
     "clocktower.prefix.generic": "§l!§r ",
     "clocktower.prefix.error": "§c!§r ",
     "clocktower.prefix.the": "The ",
     "clocktower.prefix.team.storyteller": "✎ ",
     "clocktower.prefix.team.spectator": "👁 ",
+    "clocktower.suffix.dead": " ☠",
     //
     // ERROR MESSAGES
     //
@@ -238,7 +239,7 @@
     "clocktower.notice.bag_created": "You've made a bag with the characters you selected. Press %s and click \"Start Night 1\" in the top right to hand them out.",
     "clocktower.notice.dev_mode": "Dev Mode is currently active. Make sure to run the package function and reload again before shipping.",
     "clocktower.notice.dev_mode_enabled": "Enabled dev mode.",
-    "clocktower.notice.hover_hint":"Press %s to release your mouse, then hover over your character icon in the top left to see your ability.",
+    "clocktower.notice.hover_hint": "Press %s to release your mouse, then hover over your character icon in the top left to see your ability.",
     "clocktower.notice.night_chat.storyteller.enabled": "§aEveryone§r can hear you. Press %s to toggle.",
     "clocktower.notice.night_chat.storyteller.disabled": "§cOnly local players§r can hear you. Press %s to toggle.",
     "clocktower.notice.night_chat.player.enabled": "§aEveryone§r can hear you. Press %s to toggle.",

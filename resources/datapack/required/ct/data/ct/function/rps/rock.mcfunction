@@ -1,2 +1,2 @@
-tellraw @s [{"text":"! ","color":"yellow","bold":true},{"text":"You have selected ","color":"gray","bold":false},{"text":"ROCK","color":"gray","bold":true},{"text":".","color":"gray","bold":false}]
+tellraw @s [{"translate":"clocktower.prefix.generic","color":"yellow","bold":true},{"text":"You have selected ","color":"gray","bold":false},{"text":"ROCK","color":"gray","bold":true},{"text":".","color":"gray","bold":false}]
 scoreboard players set @s rps 1
