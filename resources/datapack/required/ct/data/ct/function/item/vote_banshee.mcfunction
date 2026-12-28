@@ -2,7 +2,7 @@ scoreboard players set @s use_carrot 0
 tag @s remove voting_yes
 tag @s remove voting_banshee
 tag @s add voting_no
-tellraw @s [{"text":"Changed your vote to","color":"white"},{"text":" NO ","color":"red"},{"text":"to execute ","color":"white"},{"selector":"@a[tag=nominee]"}]
+tellraw @s [{"translate": "clocktower.vote.change","color":"white",with:[{"translate":"clocktower.vote.no","color":"red"},{"selector":"@a[tag=nominee]"}]}]
 item replace entity @s weapon.offhand with minecraft:carrot_on_a_stick[minecraft:custom_model_data={"strings":["voting_no"]},custom_name=[{text:"Voting ",color:"white",italic:false},{text:"NO",color:"red",italic:false},{text:" [Right-Click]",color:"gray",italic:false}]]
 
 tag @s add toggling_vote

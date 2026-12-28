@@ -3,8 +3,8 @@ tag @s remove voting_yes
 tag @s remove voting_ghost
 tag @s[tag=!active_banshee] add voting_no
 tag @s[tag=active_banshee] add voting_banshee
-tellraw @s[tag=!active_banshee] [{"text":"Changed your vote to","color":"white"},{"text":" NO ","color":"red"},{"text":"to execute ","color":"white"},{"selector":"@a[tag=nominee]"}]
-tellraw @s[tag=active_banshee] [{"text":"Changed your vote to","color":"white"},{"text":" YES (x2) ","color":"aqua"},{"text":"to execute ","color":"white"},{"selector":"@a[tag=nominee]"}]
+tellraw @s[tag=!active_banshee] [{"translate": "clocktower.vote.change","color":"white",with:[{"translate":"clocktower.vote.no","color":"red"},{"selector":"@a[tag=nominee]"}]}]
+tellraw @s[tag=active_banshee] [{"translate": "clocktower.vote.change","color":"white",with:[{"translate":"clocktower.vote.yes_multiplied","color":"aqua",with:[{text:"2"}]},{"selector":"@a[tag=nominee]"}]}]
 item replace entity @s[tag=!active_banshee] weapon.offhand with minecraft:carrot_on_a_stick[minecraft:custom_model_data={"strings":["voting_no"]},custom_name=[{text:"Voting ",color:"white",italic:false},{text:"NO",color:"red",italic:false},{text:" [Right-Click]",color:"gray",italic:false}]]
 item replace entity @s[tag=active_banshee] weapon.offhand with minecraft:carrot_on_a_stick[minecraft:custom_model_data={"strings":["voting_banshee"]},custom_name=[{text:"Voting ",color:"white",italic:false},{text:"YES (x2)",color:"aqua",italic:false},{text:" [Right-Click]",color:"gray",italic:false}]]
 

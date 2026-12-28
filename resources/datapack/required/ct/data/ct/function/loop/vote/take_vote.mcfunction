@@ -15,10 +15,10 @@ execute as @s[tag=voting_banshee] run scoreboard players operation total vote +=
 execute as @s[tag=voting_banshee] run scoreboard players operation total vote += @s vote_value
 
 tag @s[tag=voting_ghost] add voted_today
-tellraw @s[tag=voting_yes] [{"text":"You voted §aYES§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
-tellraw @s[tag=voting_ghost] [{"text":"You voted §aYES§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
-tellraw @s[tag=voting_banshee] [{"text":"You voted §aYES§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
-tellraw @s[tag=voting_no] [{"text":"You voted §cNO§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
+tellraw @s[tag=voting_yes] [{"translate":"clocktower.vote.you_voted",with:[{"translate":"clocktower.vote.yes","color":"green"},{"selector":"@a[tag=nominee]"}]}]
+tellraw @s[tag=voting_ghost] [{"translate":"clocktower.vote.you_voted",with:[{"translate":"clocktower.vote.yes","color":"aqua"},{"selector":"@a[tag=nominee]"}]}]
+tellraw @s[tag=voting_banshee] [{"translate":"clocktower.vote.you_voted",with:[{"translate":"clocktower.vote.yes","color":"aqua"},{"selector":"@a[tag=nominee]"}]}]
+tellraw @s[tag=voting_no] [{"translate":"clocktower.vote.you_voted",with:[{"translate":"clocktower.vote.no","color":"red"},{"selector":"@a[tag=nominee]"}]}]
 
 execute store result storage ct:players votes int 1 run scoreboard players get total vote
 execute store result storage ct:players majority int 1 run scoreboard players get current_majority vote

@@ -15,8 +15,8 @@ execute if score phase game_data matches 3 run function ct:loop/dusk
 execute if score phase game_data matches 4 run function ct:loop/night
 
 # ST chat request
-execute if entity @a[tag=requesting_chat] run title @a[tag=storyteller] actionbar [{"translate":"clocktower.prefix.generic","color":"yellow","bold":true},{"selector":"@a[tag=requesting_chat]","bold":false,"color":white},{"text":" is requesting a private chat.","color":"white","bold":false}]
-execute as @a[tag=requesting_chat] run title @s actionbar [{"translate":"clocktower.prefix.generic","color":"yellow","bold":true},{"text":" You are currently requesting a Storyteller chat.","color":"white","bold":false}]
+execute if entity @a[tag=requesting_chat] run title @a[tag=storyteller] actionbar [{"translate":"clocktower.prefix.generic","color":"yellow","bold":true},{"translate":"clocktower.command.request_chat.list","color":"white","bold":false,with:[{"selector":"@a[tag=requesting_chat]","bold":false,"color":white}]}]
+execute as @a[tag=requesting_chat] run title @s actionbar [{"translate":"clocktower.prefix.generic","color":"yellow","bold":true},{"translate":"clocktower.command.request_chat.active","color":"white","bold":false}]
 
 # On the chopping block: Player count manager
 # scoreboard players set player_count game_data 0

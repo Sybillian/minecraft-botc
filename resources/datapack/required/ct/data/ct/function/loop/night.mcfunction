@@ -4,7 +4,7 @@ clear @a[tag=in_house] minecraft:compass
 execute as @a[tag=!storyteller,tag=!spectator,tag=!in_house] unless items entity @s ct:whole_inventory minecraft:compass run function ct:item/give/compass
 tag @a remove in_house
 
-execute if entity @a[tag=!storyteller,tag=!spectator,scores={vc=0}] run title @a[tag=storyteller] actionbar [{"selector": "@a[tag=!storyteller,tag=!spectator,scores={vc=0}]"},{"text":" is not in a house.","color":"red"}]
+execute if entity @a[tag=!storyteller,tag=!spectator,scores={vc=0}] run title @a[tag=storyteller] actionbar [{"translate":"clocktower.notice.not_in_house","color":"red",with:[{"selector": "@a[tag=!storyteller,tag=!spectator,scores={vc=0}]"}]}]
 # execute unless entity @a[tag=!storyteller,tag=!spectator] unless entity @a[tag=requesting_chat] run title @a[tag=storyteller] actionbar [{"text":"All players are in a house.","color":"green"}]
 execute store result score growl game_data run random value 0..3000
 execute if score growl game_data matches 1 if score current_day game_data matches 2.. as @r[tag=!storyteller,tag=!spectator] at @s run playsound ct:clocktower.night.ambient voice @a ~ ~ ~10

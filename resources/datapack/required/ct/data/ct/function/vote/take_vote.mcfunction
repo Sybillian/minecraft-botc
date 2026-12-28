@@ -10,10 +10,10 @@ execute as @s[tag=!dead,tag=voting_yes] at @s run function ct:vote/effect/single
 scoreboard players operation total vote += @s vote_value
 tag @s remove voting_now
 
-tellraw @s[tag=voting_yes] [{"text":"You voted §aYES§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
-tellraw @s[tag=voting_ghost] [{"text":"You voted §aYES§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
-tellraw @s[tag=voting_banshee] [{"text":"You voted §bYES§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
-tellraw @s[tag=voting_no] [{"text":"You voted §cNO§r to execute "},{"selector":"@a[tag=nominee]"},{"text":"."}]
+tellraw @s[tag=voting_yes] [{"translate":"clocktower.vote.you_voted",with:[{"translate":"clocktower.vote.yes","color":"green"},{"selector":"@a[tag=nominee]"}]}]
+tellraw @s[tag=voting_ghost] [{"translate":"clocktower.vote.you_voted",with:[{"translate":"clocktower.vote.yes","color":"aqua"},{"selector":"@a[tag=nominee]"}]}]
+tellraw @s[tag=voting_banshee] [{"translate":"clocktower.vote.you_voted",with:[{"translate":"clocktower.vote.yes","color":"aqua"},{"selector":"@a[tag=nominee]"}]}]
+tellraw @s[tag=voting_no] [{"translate":"clocktower.vote.you_voted",with:[{"translate":"clocktower.vote.no","color":"red"},{"selector":"@a[tag=nominee]"}]}]
 
 function ct:admin/variables/score
 function ct:util/sync_variables

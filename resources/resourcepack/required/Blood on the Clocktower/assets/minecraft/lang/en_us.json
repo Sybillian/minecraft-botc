@@ -1,4 +1,19 @@
 {
+    //
+    // This file contains translation strings for the modpack. If you want to help translate the game into
+    // your own language, please see the CONTRIBUTING.md file in the GitHub repo!
+    //
+    // Placeholders like %s and %1$s refer to another piece of text that is inserted by the command calling the string.  
+    // For example, the line: "clocktower.world.house_label": "Home of\n%s"
+    //
+    // This string is called in ./resources/datapack/required/ct/data/ct/function/start_game/apply_labels.mcfunction,
+    // in which a target selector is defined that replaces %s with the appropriate player name. Besides cutting
+    // down on how many unique strings are needed, this means that %s can be moved in the instance of a language
+    // that would require a name to be before or after "home of."
+    //
+    //
+    // FLAN MOD
+    //
     "flan.noPermission": "",
     "flan.noPermissionSimple": "",
     "flan.noPermissionTooClose": "",
@@ -36,6 +51,7 @@
     "clocktower.world.not_the_end": "Death is not the end.",
     "clocktower.world.grimoire": "The Grimoire",
     "clocktower.world.homes": "Homes",
+    "clocktower.world.house_label": "Home of\n%s",
     //
     // MENU
     //
@@ -203,7 +219,10 @@
     //
     "clocktower.prefix.generic": "§l!§r ",
     "clocktower.prefix.error": "§c!§r ",
-    "clocktower.prefix.the": "The ",
+    "clocktower.prefix.clock": "⌚ ",
+    "clocktower.prefix.tick": "✔ ",
+    "clocktower.prefix.bullet": "• ",
+    "clocktower.prefix.team.player": "◆ ",
     "clocktower.prefix.team.storyteller": "✎ ",
     "clocktower.prefix.team.spectator": "👁 ",
     "clocktower.suffix.dead": " ☠",
@@ -233,9 +252,14 @@
     "clocktower.notice.tpallhome.player": "A mysterious force teleported you home.",
     "clocktower.notice.tpchurch.storyteller": "Minions and Demons were teleported to the church.",
     "clocktower.notice.tpchurch.player": "A mysterious force teleported you to the church.",
-    "clocktower.notice.new_target": " has selected a new target.",
-    "clocktower.notice.in_play": " is in play.",
-    "clocktower.notice.awoken": " has awoken.",
+    "clocktower.notice.new_target": "The %s has selected a new target.",
+    "clocktower.notice.in_play": "The %s is in play.",
+    "clocktower.notice.awoken": "The %s has awoken.",
+    "clocktower.notice.enabled": "enabled",
+    "clocktower.notice.disabled": "disabled",
+    "clocktower.notice.banshee_has_ability": "%s now has the Banshee ability.",
+    "clocktower.notice.banshee_no_ability": "%s no longer has the Banshee ability.",
+    "clocktower.notice.organgrinder_toggle": "Organ Grinder %s.",
     "clocktower.notice.bag_created": "You've made a bag with the characters you selected. Press %s and click \"Start Night 1\" in the top right to hand them out.",
     "clocktower.notice.dev_mode": "Dev Mode is currently active. Make sure to run the package function and reload again before shipping.",
     "clocktower.notice.dev_mode_enabled": "Enabled dev mode.",
@@ -246,12 +270,64 @@
     "clocktower.notice.night_chat.player.disabled": "§cOnly the Storyteller§r can hear you. Press %s to toggle.",
     "clocktower.notice.night_chat.spectator.enabled": "Listening to §anight chat§r. Press %s to toggle.",
     "clocktower.notice.night_chat.spectator.disabled": "Listening to §alocal players§r. Press %s to toggle.",
-    //
-    // SEAT NOTICES
-    //
+    "clocktower.notice.not_in_house": "%s is not in a house.",
+    "clocktower.notice.hidden_because_tor": "The Tor has prevented you from learning your character. You learn it if you die.",
+    // Onboarding
+    "clocktower.init.welcome": "Welcome to Ravenswood Bluff! There are just a few more steps before you can play Blood on the Clocktower:",
+    "clocktower.init.console": "%s %s from your server console.",
+    "clocktower.init.become_storyteller": "%s %s to become a Storyteller.",
+    "clocktower.init.instructions": "For instructions on how to Storytell using this pack, %s. Have fun!",
+    "clocktower.init.docs": "click here to view the documentation",
+    "clocktower.join.welcome": "Welcome! Please set your pronouns using %s to display them below your username.",
+    "clocktower.join.game_active": "A game is currently active. Please mute your microphone until it ends.",
+    "clocktower.join.alert_st_to_spectator": "%shas joined as a spectator.",
+    // Phase
+    "clocktower.notice.phase.dawn": "The sun has risen! Please return to the town square.",
+    "clocktower.notice.phase.dusk": "Time for private conversations has ended!",
+    "clocktower.notice.phase.dusk_return": "Please return to the town square for nominations.",
+    "clocktower.notice.phase.night": "Night has fallen. Please return to your homes.",
+    // Voice Chat
+    "clocktower.notice.join_vc": "Joined the %s chat.",
+    "clocktower.notice.stay_inside": "There is a demon about. Do not leave your house at night.",
+    "clocktower.voice_chat.beet_field": "Beet Field",
+    "clocktower.voice_chat.wheat_field": "Wheat Field",
+    "clocktower.voice_chat.church_of_miku": "Church of Miku",
+    "clocktower.voice_chat.graveyard": "Graveyard",
+    "clocktower.voice_chat.greenhouse": "Greenhouse",
+    "clocktower.voice_chat.inn": "Inn",
+    "clocktower.voice_chat.bakery": "Bakery",
+    "clocktower.voice_chat.st_den": "Storyteller Den",
+    "clocktower.voice_chat.red_house": "Red House",
+    "clocktower.voice_chat.orange_house": "Orange House",
+    "clocktower.voice_chat.yellow_house": "Yellow House",
+    "clocktower.voice_chat.lime_house": "Lime House",
+    "clocktower.voice_chat.green_house": "Green House",
+    "clocktower.voice_chat.mint_house": "Mint House",
+    "clocktower.voice_chat.cyan_house": "Cyan House",
+    "clocktower.voice_chat.blue_house": "Blue House",
+    "clocktower.voice_chat.navy_house": "Navy House",
+    "clocktower.voice_chat.purple_house": "Purple House",
+    "clocktower.voice_chat.pink_house": "Pink House",
+    "clocktower.voice_chat.lavender_house": "Lavender House",
+    "clocktower.voice_chat.white_house": "White House",
+    "clocktower.voice_chat.gray_house": "Gray House",
+    "clocktower.voice_chat.black_house": "Black House",
+    // Voting
+    "clocktower.vote.change": "Changed your vote to %1$s to execute %2$s.",
+    "clocktower.vote.status": "You are voting %1$s to execute %2$s.",
+    "clocktower.vote.you_voted": "You voted %1$s to execute %2$s.",
+    "clocktower.vote.these_players_voted": "These players voted: %s.",
+    "clocktower.vote.only_legion_voted": "Only Legion voted.",
+    "clocktower.vote.voting_on": "Voting on %s",
+    "clocktower.vote.closed_eyes.1": "CLOSE",
+    "clocktower.vote.closed_eyes.2": "YOUR",
+    "clocktower.vote.closed_eyes.3": "EYES",
+    "clocktower.vote.yes": "YES",
+    "clocktower.vote.yes_multiplied": "YES (x%s)",
+    "clocktower.vote.no": "NO",
+    // Seats
     "clocktower.notice.sit_down": "You have sat in seat %s.",
     "clocktower.notice.stand_up": "You are no longer seated and will spectate the upcoming game.",
-    // SEAT STRINGS
     "clocktower.seat.unoccupied": "Unoccupied",
     "clocktower.seat.interact_to_claim": "Interact to claim",
     //
@@ -265,13 +341,46 @@
     // MOTD
     "tinkerstoolkit.motd.update": "§cBlood on the Clocktower §8v%1$s§r\n§r§a%2$s %3$d - %4$d/%5$d players alive§r", //Currently unused
     "tinkerstookkit.motd.reset": "§cBlood on the Clocktower §8v%1$s§r\n§aIn between games!§r", //Currently unused
-    // WHISPER
+    // Whisper
     "clocktower.command.msg": "%1$s → %2$s : %3$s",
     "clocktower.command.msg.you": "You",
     "clocktower.command.msg.st_visible": "This message is visible to you, the recipient, and the Storyteller.",
+    // Pronouns
+    "clocktower.command.pronouns.clear": "You cleared your pronouns.",
+    "clocktower.command.pronouns.clear_op": "An operator cleared your pronouns.",
+    "clocktower.command.pronouns.set": "You set your pronouns to %s",
+    // Request Chat
+    "clocktower.command.request_chat.on": "You are now requesting a Storyteller chat. They will get to you as soon as possible.",
+    "clocktower.command.request_chat.off": "You are no longer requesting a Storyteller chat.",
+    "clocktower.command.request_chat.active": "You are currently requesting a Storyteller chat.",
+    "clocktower.command.request_chat.list": "%s is requesting a private chat.",
+    // Pointing
+    "clocktower.command.point.list": "%1$s is/are pointing at %2$s",
+    "clocktower.command.point.update": "%1$s is pointing at %2$s",
+    "clocktower.command.point.storyteller": "Pointing at a Storyteller will not change your target.",
+    // Roshambo
+    "clocktower.command.rps.select": "You have selected %s.",
+    "clocktower.command.rps.reveal": "%1$s chose %2$s!",
+    "clocktower.command.rps.rock": "ROCK",
+    "clocktower.command.rps.paper": "PAPER",
+    "clocktower.command.rps.scissors": "SCISSORS",
+    "clocktower.command.rps.shoot": "SHOOT!!",
+    //
+    // ROLE REVEAL
+    //
+    "clocktower.reveal.you_are": "You are...",
+    "clocktower.reveal.hidden": "???",
+    "clocktower.reveal.role_name": "The %s",
+    "clocktower.reveal.townsfolk": "(Good Townsfolk)",
+    "clocktower.reveal.outsider": "(Good Outsider)",
+    "clocktower.reveal.minion": "(Evil Minion)",
+    "clocktower.reveal.demon": "(Evil Demon)",
+    "clocktower.reveal.traveller": "(Traveller)",
+    "clocktower.reveal.neutral": "Neutral", // this will probably get removed, don't bother translating
     //
     // ROLE NAMES
     //
+    "clocktower.role.storyteller.name": "Storyteller",
     "clocktower.role.dusk.name": "Dusk",
     "clocktower.role.dawn.name": "Dawn",
     "clocktower.role.minioninfo.name": "Minion Information",

@@ -1,2 +1,2 @@
-tellraw @s [{"translate":"clocktower.prefix.generic","color":"yellow","bold":true},{"text":"You have selected ","color":"gray","bold":false},{"text":"PAPER","color":"gray","bold":true},{"text":".","color":"gray","bold":false}]
+tellraw @s [{"translate":"clocktower.prefix.generic","color":"yellow","bold":true},{"translate":"clocktower.command.rps.select","color":"gray","bold":false,with:[{"translate":"clocktower.command.rps.paper","color":"gray","bold":true}]}]
 scoreboard players set @s rps 2
